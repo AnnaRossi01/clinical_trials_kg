@@ -23,12 +23,16 @@ def main():
         params = dict(PARAMS)
         if token:
             params["pageToken"] = token
+        # connect to the server and search using the parameters
         response = requests.get(URL, params=params, headers=HEADERS, timeout=60)
         response.raise_for_status()
+        # convert the response in a json file
         data = response.json()
+        # count the total 
         total = data.get("totalCount", total)
         studies.extend(data.get("studies", []))
         print(f"{len(studies)} / {total}")
+        
         token = data.get("nextPageToken")
         if not token:
             break

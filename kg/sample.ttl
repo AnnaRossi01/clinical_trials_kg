@@ -1,0 +1,2014 @@
+@prefix ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/> .
+@prefix mesh: <http://id.nlm.nih.gov/mesh/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT04256317> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "A Multi-phase Study of ASTX030 (Azacitidine and Cedazuridine) in Myeloid Neoplasm Alone or in Combination With Venetoclax in AML (AZTOUND Study)" ;
+    ctkg:condition_ancestors mesh:D000740,
+        mesh:D000753,
+        mesh:D001855,
+        mesh:D002908,
+        mesh:D006425,
+        mesh:D007951,
+        mesh:D009369,
+        mesh:D009370,
+        mesh:D010335,
+        mesh:D013568,
+        mesh:D020969,
+        mesh:D054437 ;
+    ctkg:condition_mesh_terms mesh:D000754,
+        mesh:D006402,
+        mesh:D007938,
+        mesh:D009190,
+        mesh:D015470,
+        mesh:D015477 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/acute-myeloid-leukemia>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/chronic-myelomonocytic-leukemia>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/myelodysplastic-syndrome-neoplasm>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/myelodysplastic-syndromes> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/astx030-cedazuridine-azacitidine>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/azacitidine>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/cedazuridine>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/venetoclax> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/taiho-oncology-inc> ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/hemic-and-lymphatic-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/neoplasms>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/pathological-conditions-signs-and-symptoms> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT04256317" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "PHASE2",
+        "PHASE3" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-ordine-mauriziano-di-torino-torino-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-careggi-florence-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-citta-della-salute-e-della-scienza-di-torino-torino-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-di-bologna-policlinico-sant-orsola-malpighi-bologna-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-maggiore-della-carit-di-novara-novara-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-irccs-ca-granda-ospedale-maggiore-policlinico-milan-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-ptv-policlinico-tor-vergata-roma-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-santa-maria-delle-croci-di-ravenna-ravenna-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/umberto-i-policlinico-di-roma-roma-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT05002543> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "CHILD",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "CORCYM Mitral, Aortic aNd Tricuspid Post-maRket Study in a reAl-world Setting" ;
+    ctkg:condition_ancestors mesh:D002318,
+        mesh:D006331 ;
+    ctkg:condition_mesh_terms mesh:D006349 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/cardiac-valve-disease> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/corcym-s-r-l> ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/cardiovascular-diseases> ;
+    ctkg:nct_id "NCT05002543" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/a-o-u-citta-della-salute-e-della-scienza-di-torino-ospedale-molinette-torino-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/az-ospedaliero-universitaria-ospedali-riuniti-di-trieste-trieste-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-dei-colli-ospedale-monaldi-naples-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-poliambulanza-istituto-ospedaliero-brescia-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/irccs-policlinico-san-donato-milan-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-c-foncello-di-treviso-treviso-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-citt-di-lecce-lecce-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-del-cuore-g-pasquinucci-massa-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-riuniti-ancona-ancona-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-san-bortolo-vicenza-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/policlinico-paolo-giaccone-palermo-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/policlinico-s-orsola-malpighi-bologna-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT05294978> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "CHILD",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "EyeConic: Qualification for Cone-Optogenetics" ;
+    ctkg:condition_ancestors mesh:D005128,
+        mesh:D009358,
+        mesh:D012162,
+        mesh:D012164,
+        mesh:D015785,
+        mesh:D030342 ;
+    ctkg:condition_mesh_terms mesh:D000071700,
+        mesh:D058499 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/retinal-dystrophies> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/optical-coherence-tomography-oct> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/institute-of-molecular-and-clinical-ophthalmology-basel> ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/congenital-hereditary-and-neonatal-diseases-and-abnormalities>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/eye-diseases> ;
+    ctkg:nct_id "NCT05294978" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/oculista-ospedale-parma-parma-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT06031025> a ctkg:Study ;
+    ctkg:age_groups "CHILD" ;
+    ctkg:brief_title "Prevalence and Natural History of Functional Gastrointestinal Disorders Among At-risk Infants." ;
+    ctkg:condition_ancestors mesh:D003680,
+        mesh:D004066,
+        mesh:D004935,
+        mesh:D007232,
+        mesh:D009358,
+        mesh:D012816,
+        mesh:D012817,
+        mesh:D013568,
+        mesh:D015154 ;
+    ctkg:condition_mesh_terms mesh:C536228,
+        mesh:D003085,
+        mesh:D003248,
+        mesh:D003967,
+        mesh:D005764,
+        mesh:D005767 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/colic-infantile>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/constipation-functional>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/diarrhea>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/dyschezia>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/functional-gastrointestinal-disorders>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/gastroesophageal-reflux>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/vomiting-cyclical> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/questionnaire-clinical-examination> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/fondazione-policlinico-universitario-agostino-gemelli-irccs> ;
+    ctkg:max_age_years 2.0 ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/congenital-hereditary-and-neonatal-diseases-and-abnormalities>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/digestive-system-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/pathological-conditions-signs-and-symptoms> ;
+    ctkg:min_age_years 0.25 ;
+    ctkg:nct_id "NCT06031025" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-policlinico-gemelli-irccs-roma-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT06126315> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "Trial on the Biological and Clinical Effects of Acetyl-L-carnitine in ALS" ;
+    ctkg:condition_ancestors mesh:D002493,
+        mesh:D008659,
+        mesh:D009422,
+        mesh:D009468,
+        mesh:D009750,
+        mesh:D013118,
+        mesh:D016472,
+        mesh:D019636,
+        mesh:D057165,
+        mesh:D057177 ;
+    ctkg:condition_mesh_terms mesh:D000690 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/amyotrophic-lateral-sclerosis> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/acetyl-l-carnitine>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/placebo> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/mario-negri-institute-for-pharmacological-research> ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/nervous-system-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/nutritional-and-metabolic-diseases> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT06126315" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "PHASE2",
+        "PHASE3" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/a-s-p-palermo-villa-delle-ginestre-hospital-palermo-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/aou-di-modena-nuovo-ospedale-civile-s-agostino-estense-di-modena-ospedale-di-baggiovara-modena-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedale-universit-di-padova-unit-di-neurologia-clinica-padova-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-di-perugia-perugia-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-universitaria-federico-ii-di-napoli-naples-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-universitaria-luigi-vanvitelli-dipartimento-di-scienze-mediche-e-chirurgiche-avanzate-naples-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-maggiore-della-carit-novara-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-pisana-dipartimento-di-medicina-clinica-e-sperimentale-pisa-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-pisana-pisa-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-policlinico-umberto-i-universit-di-roma-la-sapienza-roma-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-socio-sanitaria-territoriale-papa-giovanni-xxiii-dipartimento-di-neurologia-bergamo-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-mondino-istituto-neurologico-nazionale-a-carattere-scientifico-irccs-pavia-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-serena-onlus-centro-clinico-nemo-ancona-torrette-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-serena-onlus-centro-clinico-nemo-brescia-brescia-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-serena-onlus-centro-clinico-nemo-milan-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-serena-onlus-centro-clinico-nemo-trento-pergine-valsugana-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/istituto-auxologico-italiano-irccs-dipartimento-di-neurologia-milan-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/san-camillo-forlanini-hospital-center-for-neuromuscolar-and-neurological-rare-diseases-unit-of-neurology-and-neurophysiopathology-roma-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT06162221> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "Study of RAS(ON) Inhibitors in Patients With Advanced RAS-mutated NSCLC" ;
+    ctkg:condition_ancestors mesh:D001984,
+        mesh:D002283,
+        mesh:D008171,
+        mesh:D009371,
+        mesh:D012140,
+        mesh:D012142,
+        mesh:D013899 ;
+    ctkg:condition_mesh_terms mesh:D002289,
+        mesh:D008175,
+        mesh:D009369 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/kras-g12c-mutated-solid-tumors-lung-cancer>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/kras-nras-hras-mutated-nsclc>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/lung-cancer-stage-iv-advanced-solid-tumor-cancer>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/non-small-cell-lung-cancer-nsclc>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/ras-g12d-mutated-nsclc> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/carboplatin>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/cisplatin>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/pembrolizumab>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/pemetrexed>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/rmc-6236>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/rmc-6291>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/rmc-9805> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/revolution-medicines-inc> ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/neoplasms>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/respiratory-tract-diseases> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT06162221" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "PHASE1",
+        "PHASE2" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/a-o-u-san-luigi-gonzaga-orbassano-scdu-oncologia-medica-orbassano-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/asst-grande-ospedale-metropolitano-niguarda-milan-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-irccs-istituto-nazionale-dei-tumori-milan-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-policlinico-universitario-a-gemelli-rome-rome-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/instituto-europeo-di-oncologia-milan-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/irccs-instituto-nazionale-tumori-ragina-elena-rome-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/istituto-romagnolo-per-lo-studio-dei-tumori-dino-amadori-irst-s-r-l-meldola-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-santa-maria-delle-croci-ravenna-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT06529913> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "Environmental Exposure to Heavy Metals, Nanoparticles, and Emergent Contaminants and Risk of Allergic Diseases" ;
+    ctkg:condition_ancestors mesh:D001519,
+        mesh:D003872,
+        mesh:D003877,
+        mesh:D004066,
+        mesh:D006967,
+        mesh:D006968,
+        mesh:D006969,
+        mesh:D007154,
+        mesh:D007280,
+        mesh:D012871,
+        mesh:D017437,
+        mesh:D017443 ;
+    ctkg:condition_mesh_terms mesh:D004485,
+        mesh:D005512,
+        mesh:D005767,
+        mesh:D017449,
+        mesh:D018876,
+        mesh:D040242 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/allergic-contact-dermatitis>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/aluminum-allergy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/chromium-eczema>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/environment-related-disease>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/environmental-exposure>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/environmental-illness>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/food-allergy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/functional-gastrointestinal-disorders>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/metal-allergy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/nickel-eczema>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/nickel-sensitivity>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/oxidative-stress>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/pollution-exposure>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/pollution-related-respiratory-disorder>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/respiratory-injury>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/risk-reduction> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/collection-of-environmental-biological-and-clinical-data> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/fondazione-policlinico-universitario-agostino-gemelli-irccs> ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/digestive-system-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/immune-system-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/skin-and-connective-tissue-diseases> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT06529913" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "NA" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-policlinico-universitario-a-gemelli-irccs-roma-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/universit-di-bologna-bologna-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT06718517> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "Impact of a TDM-guided ECPA Program for Optimizing Pharmacodynamic Target Attainment of Continuous Infusion Beta-lactam-based Regimen" ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/liver-transplant-infection> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/irccs-azienda-ospedaliero-universitaria-di-bologna> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT06718517" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/irccs-azienda-ospedaliero-universitaria-di-bologna-bologna-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT06726148> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "Study of ECI830 Single Agent or in Combination in Patients With Advanced HR+/HER2- Breast Cancer and in Patients With Other Advanced Solid Tumors" ;
+    ctkg:condition_ancestors mesh:D001941,
+        mesh:D001984,
+        mesh:D002283,
+        mesh:D008171,
+        mesh:D008175,
+        mesh:D009369,
+        mesh:D009371,
+        mesh:D012140,
+        mesh:D012142,
+        mesh:D012871,
+        mesh:D013899,
+        mesh:D017437 ;
+    ctkg:condition_mesh_terms mesh:D001943,
+        mesh:D055752 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/advanced-ccne1-amplified-solid-tumors>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/advanced-hr-her2-breast-cancer>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/extensive-stage-small-cell-lung-cancer> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/eci830>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/fulvestrant>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/ribociclib> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/novartis-pharmaceuticals> ;
+    ctkg:max_age_years 100.0 ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/neoplasms>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/respiratory-tract-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/skin-and-connective-tissue-diseases> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT06726148" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "PHASE1",
+        "PHASE2" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/novartis-investigative-site-milan-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/novartis-investigative-site-modena-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT06747117> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "A Study of Patients With Lower Extremity Acute Limb Ischemia to Remove Thrombus With the Indigo™ Aspiration System (STRIDE II)" ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/le-ali>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/lower-extremity-acute-limb-ischemia> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/indigo-aspiration-system> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/penumbra-inc> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT06747117" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/asst-degli-spedali-civili-di-brescia-brescia-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-policlinico-san-martino-genova-genoa-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT06773533> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "Registry of Adjuvant Hormone-blockade Breast Cancer Patients Evaluated for Bone Mineral Metabolism" ;
+    ctkg:condition_ancestors mesh:D001941,
+        mesh:D009369,
+        mesh:D009371,
+        mesh:D012871,
+        mesh:D017437 ;
+    ctkg:condition_mesh_terms mesh:D001943 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/breast-cancer> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/irccs-azienda-ospedaliero-universitaria-di-bologna> ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/neoplasms>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/skin-and-connective-tissue-diseases> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT06773533" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/irccs-azienda-ospedaliero-universitaria-di-bologna-bologna-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT06784440> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "CHILD" ;
+    ctkg:brief_title "Search for Noninvasive Markers of \"Graft Injury\" in Pediatric and Adult Patients With Congenital Heart Disease Undergoing Cardiac Transplantation" ;
+    ctkg:condition_ancestors mesh:D000013,
+        mesh:D002318,
+        mesh:D006331,
+        mesh:D009358,
+        mesh:D018376 ;
+    ctkg:condition_mesh_terms mesh:D006330 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/adult-congenital-heart-disease>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/congenital-heart-disease-chd>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/heart-transplant-patients>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/pediatric-congenital-heart-disease> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/evaluation-of-circulating-donor-free-dna-in-the-recipient-s-blood-dd-cfdna-donor-derived-cell-free-dna> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/irccs-azienda-ospedaliero-universitaria-di-bologna> ;
+    ctkg:max_age_years 44.0 ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/cardiovascular-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/congenital-hereditary-and-neonatal-diseases-and-abnormalities> ;
+    ctkg:nct_id "NCT06784440" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "NA" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/irccs-azienda-ospedaliero-universitaria-di-bologna-bologna-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT06823193> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "The Impact of Self-processing on Mental Time Travel" ;
+    ctkg:condition_ancestors mesh:D001927,
+        mesh:D002493,
+        mesh:D006259,
+        mesh:D009422,
+        mesh:D014947,
+        mesh:D020196 ;
+    ctkg:condition_mesh_terms mesh:D001930 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/brain-injuries-focal> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/age-estimation-control-task>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/lifeline-task>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/mental-time-travel-task> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/istituti-clinici-scientifici-maugeri-spa> ;
+    ctkg:max_age_years 80.0 ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/nervous-system-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/wounds-and-injuries> ;
+    ctkg:min_age_years 40.0 ;
+    ctkg:nct_id "NCT06823193" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "NA" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/istituti-clinici-scientifici-maugeri-castel-goffredo-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT07215585> a ctkg:Study ;
+    ctkg:age_groups "OLDER_ADULT" ;
+    ctkg:brief_title "AZD0486 1L Therapy for Elderly or Unfit Participants With LBCL" ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/large-b-cell-lymphoma> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/azd0486>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/r-mini-chop> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/astrazeneca> ;
+    ctkg:max_age_years 130.0 ;
+    ctkg:min_age_years 65.0 ;
+    ctkg:nct_id "NCT07215585" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "PHASE3" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/research-site-bologna-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/research-site-milan-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/research-site-naples-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT07325864> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "Molecular Phenotyping of Primitive Lung Cancer and Metastatic Site" ;
+    ctkg:condition_ancestors mesh:D001984,
+        mesh:D002283,
+        mesh:D008171,
+        mesh:D009369,
+        mesh:D009371,
+        mesh:D010335,
+        mesh:D012140,
+        mesh:D012142,
+        mesh:D013568,
+        mesh:D013899 ;
+    ctkg:condition_mesh_terms mesh:D002289,
+        mesh:D004194,
+        mesh:D008175 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/lung-cancer-diagnosis>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/nsclc> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/european-institute-of-oncology> ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/neoplasms>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/pathological-conditions-signs-and-symptoms>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/respiratory-tract-diseases> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT07325864" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/istituto-europeo-di-oncologia-milan-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT07371468> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "A Study of GSK5926371 in Participants With B-cell Driven Autoimmune Rheumatic Diseases (ARD)" ;
+    ctkg:condition_ancestors mesh:D001168,
+        mesh:D001327,
+        mesh:D003240,
+        mesh:D005128,
+        mesh:D007154,
+        mesh:D007592,
+        mesh:D007766,
+        mesh:D009057,
+        mesh:D009059,
+        mesh:D009135,
+        mesh:D009140,
+        mesh:D009422,
+        mesh:D009468,
+        mesh:D012216,
+        mesh:D012466,
+        mesh:D014987,
+        mesh:D015352,
+        mesh:D017437 ;
+    ctkg:condition_mesh_terms mesh:D001172,
+        mesh:D008180,
+        mesh:D009220,
+        mesh:D012859 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/systemic-lupus-erythematosus> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/gsk5926371> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/glaxosmithkline> ;
+    ctkg:max_age_years 70.0 ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/eye-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/immune-system-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/musculoskeletal-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/nervous-system-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/skin-and-connective-tissue-diseases> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT07371468" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "PHASE1" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/gsk-investigational-site-cona-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT07448350> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "TENS for Restoring Somatotopic Sensory Feedback in Lower Limb Amputees and Improving Phantom Limb Perception" ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/lower-limb-amputation-above-knee>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/lower-limb-amputation-below-knee> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/transcutaneal-electrical-nerve-stimulation> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/campus-bio-medico-university> ;
+    ctkg:max_age_years 80.0 ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT07448350" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "NA" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/don-gnocchi-foundation-rome-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT07689214> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "Normast3 for Adults With Diabetic Polyneuropathy" ;
+    ctkg:condition_ancestors mesh:D003920,
+        mesh:D004700,
+        mesh:D008659,
+        mesh:D009422,
+        mesh:D009461,
+        mesh:D009468,
+        mesh:D009750,
+        mesh:D010146,
+        mesh:D010523,
+        mesh:D012816,
+        mesh:D013568,
+        mesh:D044882,
+        mesh:D048909 ;
+    ctkg:condition_mesh_terms mesh:D003924,
+        mesh:D003929,
+        mesh:D009437 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/diabete-type-2> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/normast-3-a-food-for-special-medical-purposes-fsmp-containing-co-micronized-palmitoylethanolamide-pea-with-rutin-and-hydroxytyrosol-it-is-designed-to-support-the-management-of-diabetic-polyneu>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/placebo> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/university-of-roma-la-sapienza> ;
+    ctkg:max_age_years 80.0 ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/endocrine-system-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/nervous-system-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/nutritional-and-metabolic-diseases>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/area/pathological-conditions-signs-and-symptoms> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT07689214" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "NA" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/department-of-human-neuroscience-rome-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT07812740> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "OLDER_ADULT" ;
+    ctkg:brief_title "Italian Trigeminal Autonomic Cephalalgias Assessment Study" ;
+    ctkg:condition_ancestors mesh:D001927,
+        mesh:D002493,
+        mesh:D009422,
+        mesh:D020773,
+        mesh:D051270 ;
+    ctkg:condition_mesh_terms mesh:D003027,
+        mesh:D051302,
+        mesh:D051303 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/cluster-headache>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/hemicrania-continua>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/paroxysmal-hemicrania>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/short-lasting-unilateral-neuralgiform-headache-attacks>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/sunct>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/condition/trigeminal-autonomic-cephalalgias> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/fondazione-i-r-c-c-s-istituto-neurologico-carlo-besta> ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/nervous-system-diseases> ;
+    ctkg:min_age_years 18.0 ;
+    ctkg:nct_id "NCT07812740" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-irccs-istituto-neurologico-carlo-besta-milan-italy> .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/study/NCT07935135> a ctkg:Study ;
+    ctkg:age_groups "ADULT",
+        "CHILD" ;
+    ctkg:brief_title "Study of CMP-002 in Participants With SYNGAP1-Related Disorder" ;
+    ctkg:condition_mesh_terms mesh:D009422 ;
+    ctkg:conditions <https://w3id.org/annarossi01/clinical-trials-kg/condition/nervous-system-disease> ;
+    ctkg:interventions <https://w3id.org/annarossi01/clinical-trials-kg/intervention/cmp-002>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/intervention/sham-prick> ;
+    ctkg:lead_sponsor <https://w3id.org/annarossi01/clinical-trials-kg/sponsor/camp4-therapeutics-corporation> ;
+    ctkg:max_age_years 18.0 ;
+    ctkg:medical_areas <https://w3id.org/annarossi01/clinical-trials-kg/area/nervous-system-diseases> ;
+    ctkg:min_age_years 2.0 ;
+    ctkg:nct_id "NCT07935135" ;
+    ctkg:overall_status "RECRUITING" ;
+    ctkg:phases "PHASE1",
+        "PHASE2" ;
+    ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-universitaria-meyer-irccs-florence-italy>,
+        <https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-pediatrico-bambino-gesu-rome-italy> .
+
+mesh:C536228 a ctkg:MeshTerm ;
+    rdfs:label "Familial cyclic vomiting syndrome" ;
+    ctkg:mesh_id "C536228" ;
+    ctkg:term "Familial cyclic vomiting syndrome" .
+
+mesh:D000013 a ctkg:MeshTerm ;
+    rdfs:label "Congenital Abnormalities" ;
+    ctkg:mesh_id "D000013" ;
+    ctkg:term "Congenital Abnormalities" .
+
+mesh:D000071700 a ctkg:MeshTerm ;
+    rdfs:label "Cone-Rod Dystrophies" ;
+    ctkg:mesh_id "D000071700" ;
+    ctkg:term "Cone-Rod Dystrophies" .
+
+mesh:D000690 a ctkg:MeshTerm ;
+    rdfs:label "Amyotrophic Lateral Sclerosis" ;
+    ctkg:mesh_id "D000690" ;
+    ctkg:term "Amyotrophic Lateral Sclerosis" .
+
+mesh:D000740 a ctkg:MeshTerm ;
+    rdfs:label "Anemia" ;
+    ctkg:mesh_id "D000740" ;
+    ctkg:term "Anemia" .
+
+mesh:D000753 a ctkg:MeshTerm ;
+    rdfs:label "Anemia, Refractory" ;
+    ctkg:mesh_id "D000753" ;
+    ctkg:term "Anemia, Refractory" .
+
+mesh:D000754 a ctkg:MeshTerm ;
+    rdfs:label "Anemia, Refractory, with Excess of Blasts" ;
+    ctkg:mesh_id "D000754" ;
+    ctkg:term "Anemia, Refractory, with Excess of Blasts" .
+
+mesh:D001168 a ctkg:MeshTerm ;
+    rdfs:label "Arthritis" ;
+    ctkg:mesh_id "D001168" ;
+    ctkg:term "Arthritis" .
+
+mesh:D001172 a ctkg:MeshTerm ;
+    rdfs:label "Arthritis, Rheumatoid" ;
+    ctkg:mesh_id "D001172" ;
+    ctkg:term "Arthritis, Rheumatoid" .
+
+mesh:D001327 a ctkg:MeshTerm ;
+    rdfs:label "Autoimmune Diseases" ;
+    ctkg:mesh_id "D001327" ;
+    ctkg:term "Autoimmune Diseases" .
+
+mesh:D001519 a ctkg:MeshTerm ;
+    rdfs:label "Behavior" ;
+    ctkg:mesh_id "D001519" ;
+    ctkg:term "Behavior" .
+
+mesh:D001855 a ctkg:MeshTerm ;
+    rdfs:label "Bone Marrow Diseases" ;
+    ctkg:mesh_id "D001855" ;
+    ctkg:term "Bone Marrow Diseases" .
+
+mesh:D001930 a ctkg:MeshTerm ;
+    rdfs:label "Brain Injuries" ;
+    ctkg:mesh_id "D001930" ;
+    ctkg:term "Brain Injuries" .
+
+mesh:D002908 a ctkg:MeshTerm ;
+    rdfs:label "Chronic Disease" ;
+    ctkg:mesh_id "D002908" ;
+    ctkg:term "Chronic Disease" .
+
+mesh:D003027 a ctkg:MeshTerm ;
+    rdfs:label "Cluster Headache" ;
+    ctkg:mesh_id "D003027" ;
+    ctkg:term "Cluster Headache" .
+
+mesh:D003085 a ctkg:MeshTerm ;
+    rdfs:label "Colic" ;
+    ctkg:mesh_id "D003085" ;
+    ctkg:term "Colic" .
+
+mesh:D003240 a ctkg:MeshTerm ;
+    rdfs:label "Connective Tissue Diseases" ;
+    ctkg:mesh_id "D003240" ;
+    ctkg:term "Connective Tissue Diseases" .
+
+mesh:D003248 a ctkg:MeshTerm ;
+    rdfs:label "Constipation" ;
+    ctkg:mesh_id "D003248" ;
+    ctkg:term "Constipation" .
+
+mesh:D003680 a ctkg:MeshTerm ;
+    rdfs:label "Deglutition Disorders" ;
+    ctkg:mesh_id "D003680" ;
+    ctkg:term "Deglutition Disorders" .
+
+mesh:D003872 a ctkg:MeshTerm ;
+    rdfs:label "Dermatitis" ;
+    ctkg:mesh_id "D003872" ;
+    ctkg:term "Dermatitis" .
+
+mesh:D003877 a ctkg:MeshTerm ;
+    rdfs:label "Dermatitis, Contact" ;
+    ctkg:mesh_id "D003877" ;
+    ctkg:term "Dermatitis, Contact" .
+
+mesh:D003920 a ctkg:MeshTerm ;
+    rdfs:label "Diabetes Mellitus" ;
+    ctkg:mesh_id "D003920" ;
+    ctkg:term "Diabetes Mellitus" .
+
+mesh:D003924 a ctkg:MeshTerm ;
+    rdfs:label "Diabetes Mellitus, Type 2" ;
+    ctkg:mesh_id "D003924" ;
+    ctkg:term "Diabetes Mellitus, Type 2" .
+
+mesh:D003929 a ctkg:MeshTerm ;
+    rdfs:label "Diabetic Neuropathies" ;
+    ctkg:mesh_id "D003929" ;
+    ctkg:term "Diabetic Neuropathies" .
+
+mesh:D003967 a ctkg:MeshTerm ;
+    rdfs:label "Diarrhea" ;
+    ctkg:mesh_id "D003967" ;
+    ctkg:term "Diarrhea" .
+
+mesh:D004194 a ctkg:MeshTerm ;
+    rdfs:label "Disease" ;
+    ctkg:mesh_id "D004194" ;
+    ctkg:term "Disease" .
+
+mesh:D004485 a ctkg:MeshTerm ;
+    rdfs:label "Eczema" ;
+    ctkg:mesh_id "D004485" ;
+    ctkg:term "Eczema" .
+
+mesh:D004700 a ctkg:MeshTerm ;
+    rdfs:label "Endocrine System Diseases" ;
+    ctkg:mesh_id "D004700" ;
+    ctkg:term "Endocrine System Diseases" .
+
+mesh:D004935 a ctkg:MeshTerm ;
+    rdfs:label "Esophageal Diseases" ;
+    ctkg:mesh_id "D004935" ;
+    ctkg:term "Esophageal Diseases" .
+
+mesh:D005512 a ctkg:MeshTerm ;
+    rdfs:label "Food Hypersensitivity" ;
+    ctkg:mesh_id "D005512" ;
+    ctkg:term "Food Hypersensitivity" .
+
+mesh:D005764 a ctkg:MeshTerm ;
+    rdfs:label "Gastroesophageal Reflux" ;
+    ctkg:mesh_id "D005764" ;
+    ctkg:term "Gastroesophageal Reflux" .
+
+mesh:D006259 a ctkg:MeshTerm ;
+    rdfs:label "Craniocerebral Trauma" ;
+    ctkg:mesh_id "D006259" ;
+    ctkg:term "Craniocerebral Trauma" .
+
+mesh:D006330 a ctkg:MeshTerm ;
+    rdfs:label "Heart Defects, Congenital" ;
+    ctkg:mesh_id "D006330" ;
+    ctkg:term "Heart Defects, Congenital" .
+
+mesh:D006349 a ctkg:MeshTerm ;
+    rdfs:label "Heart Valve Diseases" ;
+    ctkg:mesh_id "D006349" ;
+    ctkg:term "Heart Valve Diseases" .
+
+mesh:D006402 a ctkg:MeshTerm ;
+    rdfs:label "Hematologic Diseases" ;
+    ctkg:mesh_id "D006402" ;
+    ctkg:term "Hematologic Diseases" .
+
+mesh:D006425 a ctkg:MeshTerm ;
+    rdfs:label "Hemic and Lymphatic Diseases" ;
+    ctkg:mesh_id "D006425" ;
+    ctkg:term "Hemic and Lymphatic Diseases" .
+
+mesh:D006967 a ctkg:MeshTerm ;
+    rdfs:label "Hypersensitivity" ;
+    ctkg:mesh_id "D006967" ;
+    ctkg:term "Hypersensitivity" .
+
+mesh:D006968 a ctkg:MeshTerm ;
+    rdfs:label "Hypersensitivity, Delayed" ;
+    ctkg:mesh_id "D006968" ;
+    ctkg:term "Hypersensitivity, Delayed" .
+
+mesh:D006969 a ctkg:MeshTerm ;
+    rdfs:label "Hypersensitivity, Immediate" ;
+    ctkg:mesh_id "D006969" ;
+    ctkg:term "Hypersensitivity, Immediate" .
+
+mesh:D007232 a ctkg:MeshTerm ;
+    rdfs:label "Infant, Newborn, Diseases" ;
+    ctkg:mesh_id "D007232" ;
+    ctkg:term "Infant, Newborn, Diseases" .
+
+mesh:D007280 a ctkg:MeshTerm ;
+    rdfs:label "Disorders of Environmental Origin" ;
+    ctkg:mesh_id "D007280" ;
+    ctkg:term "Disorders of Environmental Origin" .
+
+mesh:D007592 a ctkg:MeshTerm ;
+    rdfs:label "Joint Diseases" ;
+    ctkg:mesh_id "D007592" ;
+    ctkg:term "Joint Diseases" .
+
+mesh:D007766 a ctkg:MeshTerm ;
+    rdfs:label "Lacrimal Apparatus Diseases" ;
+    ctkg:mesh_id "D007766" ;
+    ctkg:term "Lacrimal Apparatus Diseases" .
+
+mesh:D007938 a ctkg:MeshTerm ;
+    rdfs:label "Leukemia" ;
+    ctkg:mesh_id "D007938" ;
+    ctkg:term "Leukemia" .
+
+mesh:D007951 a ctkg:MeshTerm ;
+    rdfs:label "Leukemia, Myeloid" ;
+    ctkg:mesh_id "D007951" ;
+    ctkg:term "Leukemia, Myeloid" .
+
+mesh:D008180 a ctkg:MeshTerm ;
+    rdfs:label "Lupus Erythematosus, Systemic" ;
+    ctkg:mesh_id "D008180" ;
+    ctkg:term "Lupus Erythematosus, Systemic" .
+
+mesh:D009057 a ctkg:MeshTerm ;
+    rdfs:label "Stomatognathic Diseases" ;
+    ctkg:mesh_id "D009057" ;
+    ctkg:term "Stomatognathic Diseases" .
+
+mesh:D009059 a ctkg:MeshTerm ;
+    rdfs:label "Mouth Diseases" ;
+    ctkg:mesh_id "D009059" ;
+    ctkg:term "Mouth Diseases" .
+
+mesh:D009135 a ctkg:MeshTerm ;
+    rdfs:label "Muscular Diseases" ;
+    ctkg:mesh_id "D009135" ;
+    ctkg:term "Muscular Diseases" .
+
+mesh:D009140 a ctkg:MeshTerm ;
+    rdfs:label "Musculoskeletal Diseases" ;
+    ctkg:mesh_id "D009140" ;
+    ctkg:term "Musculoskeletal Diseases" .
+
+mesh:D009190 a ctkg:MeshTerm ;
+    rdfs:label "Myelodysplastic Syndromes" ;
+    ctkg:mesh_id "D009190" ;
+    ctkg:term "Myelodysplastic Syndromes" .
+
+mesh:D009220 a ctkg:MeshTerm ;
+    rdfs:label "Myositis" ;
+    ctkg:mesh_id "D009220" ;
+    ctkg:term "Myositis" .
+
+mesh:D009370 a ctkg:MeshTerm ;
+    rdfs:label "Neoplasms by Histologic Type" ;
+    ctkg:mesh_id "D009370" ;
+    ctkg:term "Neoplasms by Histologic Type" .
+
+mesh:D009437 a ctkg:MeshTerm ;
+    rdfs:label "Neuralgia" ;
+    ctkg:mesh_id "D009437" ;
+    ctkg:term "Neuralgia" .
+
+mesh:D009461 a ctkg:MeshTerm ;
+    rdfs:label "Neurologic Manifestations" ;
+    ctkg:mesh_id "D009461" ;
+    ctkg:term "Neurologic Manifestations" .
+
+mesh:D010146 a ctkg:MeshTerm ;
+    rdfs:label "Pain" ;
+    ctkg:mesh_id "D010146" ;
+    ctkg:term "Pain" .
+
+mesh:D010523 a ctkg:MeshTerm ;
+    rdfs:label "Peripheral Nervous System Diseases" ;
+    ctkg:mesh_id "D010523" ;
+    ctkg:term "Peripheral Nervous System Diseases" .
+
+mesh:D012162 a ctkg:MeshTerm ;
+    rdfs:label "Retinal Degeneration" ;
+    ctkg:mesh_id "D012162" ;
+    ctkg:term "Retinal Degeneration" .
+
+mesh:D012164 a ctkg:MeshTerm ;
+    rdfs:label "Retinal Diseases" ;
+    ctkg:mesh_id "D012164" ;
+    ctkg:term "Retinal Diseases" .
+
+mesh:D012216 a ctkg:MeshTerm ;
+    rdfs:label "Rheumatic Diseases" ;
+    ctkg:mesh_id "D012216" ;
+    ctkg:term "Rheumatic Diseases" .
+
+mesh:D012466 a ctkg:MeshTerm ;
+    rdfs:label "Salivary Gland Diseases" ;
+    ctkg:mesh_id "D012466" ;
+    ctkg:term "Salivary Gland Diseases" .
+
+mesh:D012817 a ctkg:MeshTerm ;
+    rdfs:label "Signs and Symptoms, Digestive" ;
+    ctkg:mesh_id "D012817" ;
+    ctkg:term "Signs and Symptoms, Digestive" .
+
+mesh:D012859 a ctkg:MeshTerm ;
+    rdfs:label "Sjogren's Syndrome" ;
+    ctkg:mesh_id "D012859" ;
+    ctkg:term "Sjogren's Syndrome" .
+
+mesh:D013118 a ctkg:MeshTerm ;
+    rdfs:label "Spinal Cord Diseases" ;
+    ctkg:mesh_id "D013118" ;
+    ctkg:term "Spinal Cord Diseases" .
+
+mesh:D014947 a ctkg:MeshTerm ;
+    rdfs:label "Wounds and Injuries" ;
+    ctkg:mesh_id "D014947" ;
+    ctkg:term "Wounds and Injuries" .
+
+mesh:D014987 a ctkg:MeshTerm ;
+    rdfs:label "Xerostomia" ;
+    ctkg:mesh_id "D014987" ;
+    ctkg:term "Xerostomia" .
+
+mesh:D015154 a ctkg:MeshTerm ;
+    rdfs:label "Esophageal Motility Disorders" ;
+    ctkg:mesh_id "D015154" ;
+    ctkg:term "Esophageal Motility Disorders" .
+
+mesh:D015352 a ctkg:MeshTerm ;
+    rdfs:label "Dry Eye Syndromes" ;
+    ctkg:mesh_id "D015352" ;
+    ctkg:term "Dry Eye Syndromes" .
+
+mesh:D015470 a ctkg:MeshTerm ;
+    rdfs:label "Leukemia, Myeloid, Acute" ;
+    ctkg:mesh_id "D015470" ;
+    ctkg:term "Leukemia, Myeloid, Acute" .
+
+mesh:D015477 a ctkg:MeshTerm ;
+    rdfs:label "Leukemia, Myelomonocytic, Chronic" ;
+    ctkg:mesh_id "D015477" ;
+    ctkg:term "Leukemia, Myelomonocytic, Chronic" .
+
+mesh:D015785 a ctkg:MeshTerm ;
+    rdfs:label "Eye Diseases, Hereditary" ;
+    ctkg:mesh_id "D015785" ;
+    ctkg:term "Eye Diseases, Hereditary" .
+
+mesh:D016472 a ctkg:MeshTerm ;
+    rdfs:label "Motor Neuron Disease" ;
+    ctkg:mesh_id "D016472" ;
+    ctkg:term "Motor Neuron Disease" .
+
+mesh:D017443 a ctkg:MeshTerm ;
+    rdfs:label "Skin Diseases, Eczematous" ;
+    ctkg:mesh_id "D017443" ;
+    ctkg:term "Skin Diseases, Eczematous" .
+
+mesh:D017449 a ctkg:MeshTerm ;
+    rdfs:label "Dermatitis, Allergic Contact" ;
+    ctkg:mesh_id "D017449" ;
+    ctkg:term "Dermatitis, Allergic Contact" .
+
+mesh:D018376 a ctkg:MeshTerm ;
+    rdfs:label "Cardiovascular Abnormalities" ;
+    ctkg:mesh_id "D018376" ;
+    ctkg:term "Cardiovascular Abnormalities" .
+
+mesh:D018876 a ctkg:MeshTerm ;
+    rdfs:label "Environmental Illness" ;
+    ctkg:mesh_id "D018876" ;
+    ctkg:term "Environmental Illness" .
+
+mesh:D019636 a ctkg:MeshTerm ;
+    rdfs:label "Neurodegenerative Diseases" ;
+    ctkg:mesh_id "D019636" ;
+    ctkg:term "Neurodegenerative Diseases" .
+
+mesh:D020196 a ctkg:MeshTerm ;
+    rdfs:label "Trauma, Nervous System" ;
+    ctkg:mesh_id "D020196" ;
+    ctkg:term "Trauma, Nervous System" .
+
+mesh:D020773 a ctkg:MeshTerm ;
+    rdfs:label "Headache Disorders" ;
+    ctkg:mesh_id "D020773" ;
+    ctkg:term "Headache Disorders" .
+
+mesh:D020969 a ctkg:MeshTerm ;
+    rdfs:label "Disease Attributes" ;
+    ctkg:mesh_id "D020969" ;
+    ctkg:term "Disease Attributes" .
+
+mesh:D030342 a ctkg:MeshTerm ;
+    rdfs:label "Genetic Diseases, Inborn" ;
+    ctkg:mesh_id "D030342" ;
+    ctkg:term "Genetic Diseases, Inborn" .
+
+mesh:D040242 a ctkg:MeshTerm ;
+    rdfs:label "Risk Reduction Behavior" ;
+    ctkg:mesh_id "D040242" ;
+    ctkg:term "Risk Reduction Behavior" .
+
+mesh:D044882 a ctkg:MeshTerm ;
+    rdfs:label "Glucose Metabolism Disorders" ;
+    ctkg:mesh_id "D044882" ;
+    ctkg:term "Glucose Metabolism Disorders" .
+
+mesh:D048909 a ctkg:MeshTerm ;
+    rdfs:label "Diabetes Complications" ;
+    ctkg:mesh_id "D048909" ;
+    ctkg:term "Diabetes Complications" .
+
+mesh:D051270 a ctkg:MeshTerm ;
+    rdfs:label "Headache Disorders, Primary" ;
+    ctkg:mesh_id "D051270" ;
+    ctkg:term "Headache Disorders, Primary" .
+
+mesh:D051302 a ctkg:MeshTerm ;
+    rdfs:label "Paroxysmal Hemicrania" ;
+    ctkg:mesh_id "D051302" ;
+    ctkg:term "Paroxysmal Hemicrania" .
+
+mesh:D051303 a ctkg:MeshTerm ;
+    rdfs:label "Trigeminal Autonomic Cephalalgias" ;
+    ctkg:mesh_id "D051303" ;
+    ctkg:term "Trigeminal Autonomic Cephalalgias" .
+
+mesh:D054437 a ctkg:MeshTerm ;
+    rdfs:label "Myelodysplastic-Myeloproliferative Diseases" ;
+    ctkg:mesh_id "D054437" ;
+    ctkg:term "Myelodysplastic-Myeloproliferative Diseases" .
+
+mesh:D055752 a ctkg:MeshTerm ;
+    rdfs:label "Small Cell Lung Carcinoma" ;
+    ctkg:mesh_id "D055752" ;
+    ctkg:term "Small Cell Lung Carcinoma" .
+
+mesh:D057165 a ctkg:MeshTerm ;
+    rdfs:label "Proteostasis Deficiencies" ;
+    ctkg:mesh_id "D057165" ;
+    ctkg:term "Proteostasis Deficiencies" .
+
+mesh:D057177 a ctkg:MeshTerm ;
+    rdfs:label "TDP-43 Proteinopathies" ;
+    ctkg:mesh_id "D057177" ;
+    ctkg:term "TDP-43 Proteinopathies" .
+
+mesh:D058499 a ctkg:MeshTerm ;
+    rdfs:label "Retinal Dystrophies" ;
+    ctkg:mesh_id "D058499" ;
+    ctkg:term "Retinal Dystrophies" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/endocrine-system-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Endocrine System Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/hemic-and-lymphatic-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Hemic and Lymphatic Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/musculoskeletal-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Musculoskeletal Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/wounds-and-injuries> a ctkg:MedicalArea ;
+    ctkg:area_name "Wounds and Injuries" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/acute-myeloid-leukemia> a ctkg:Condition ;
+    ctkg:condition_name "Acute Myeloid Leukemia" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/adult-congenital-heart-disease> a ctkg:Condition ;
+    ctkg:condition_name "Adult Congenital Heart Disease" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/advanced-ccne1-amplified-solid-tumors> a ctkg:Condition ;
+    ctkg:condition_name "Advanced CCNE1-amplified Solid Tumors" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/advanced-hr-her2-breast-cancer> a ctkg:Condition ;
+    ctkg:condition_name "Advanced HR+/HER2- Breast Cancer" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/allergic-contact-dermatitis> a ctkg:Condition ;
+    ctkg:condition_name "Allergic Contact Dermatitis" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/aluminum-allergy> a ctkg:Condition ;
+    ctkg:condition_name "Aluminum Allergy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/amyotrophic-lateral-sclerosis> a ctkg:Condition ;
+    ctkg:condition_name "Amyotrophic Lateral Sclerosis" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/brain-injuries-focal> a ctkg:Condition ;
+    ctkg:condition_name "Brain Injuries, Focal" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/breast-cancer> a ctkg:Condition ;
+    ctkg:condition_name "Breast Cancer" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/cardiac-valve-disease> a ctkg:Condition ;
+    ctkg:condition_name "Cardiac Valve Disease" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/chromium-eczema> a ctkg:Condition ;
+    ctkg:condition_name "Chromium; Eczema" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/chronic-myelomonocytic-leukemia> a ctkg:Condition ;
+    ctkg:condition_name "Chronic Myelomonocytic Leukemia" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/cluster-headache> a ctkg:Condition ;
+    ctkg:condition_name "Cluster Headache" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/colic-infantile> a ctkg:Condition ;
+    ctkg:condition_name "Colic, Infantile" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/congenital-heart-disease-chd> a ctkg:Condition ;
+    ctkg:condition_name "Congenital Heart Disease (CHD)" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/constipation-functional> a ctkg:Condition ;
+    ctkg:condition_name "Constipation - Functional" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/diabete-type-2> a ctkg:Condition ;
+    ctkg:condition_name "Diabete Type 2" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/diarrhea> a ctkg:Condition ;
+    ctkg:condition_name "Diarrhea" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/dyschezia> a ctkg:Condition ;
+    ctkg:condition_name "Dyschezia" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/environment-related-disease> a ctkg:Condition ;
+    ctkg:condition_name "Environment Related Disease" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/environmental-exposure> a ctkg:Condition ;
+    ctkg:condition_name "Environmental Exposure" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/environmental-illness> a ctkg:Condition ;
+    ctkg:condition_name "Environmental Illness" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/extensive-stage-small-cell-lung-cancer> a ctkg:Condition ;
+    ctkg:condition_name "Extensive-stage Small Cell Lung Cancer" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/food-allergy> a ctkg:Condition ;
+    ctkg:condition_name "Food Allergy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/gastroesophageal-reflux> a ctkg:Condition ;
+    ctkg:condition_name "Gastroesophageal Reflux" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/heart-transplant-patients> a ctkg:Condition ;
+    ctkg:condition_name "Heart Transplant Patients" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/hemicrania-continua> a ctkg:Condition ;
+    ctkg:condition_name "Hemicrania Continua" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/kras-g12c-mutated-solid-tumors-lung-cancer> a ctkg:Condition ;
+    ctkg:condition_name "KRAS G12C-mutated Solid Tumors, Lung Cancer" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/kras-nras-hras-mutated-nsclc> a ctkg:Condition ;
+    ctkg:condition_name "KRAS, NRAS, HRAS-mutated NSCLC" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/large-b-cell-lymphoma> a ctkg:Condition ;
+    ctkg:condition_name "Large B-cell Lymphoma" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/le-ali> a ctkg:Condition ;
+    ctkg:condition_name "LE ALI" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/liver-transplant-infection> a ctkg:Condition ;
+    ctkg:condition_name "Liver Transplant Infection" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/lower-extremity-acute-limb-ischemia> a ctkg:Condition ;
+    ctkg:condition_name "Lower Extremity Acute Limb Ischemia" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/lower-limb-amputation-above-knee> a ctkg:Condition ;
+    ctkg:condition_name "Lower Limb Amputation Above Knee" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/lower-limb-amputation-below-knee> a ctkg:Condition ;
+    ctkg:condition_name "Lower Limb Amputation Below Knee" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/lung-cancer-diagnosis> a ctkg:Condition ;
+    ctkg:condition_name "Lung Cancer (Diagnosis)" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/lung-cancer-stage-iv-advanced-solid-tumor-cancer> a ctkg:Condition ;
+    ctkg:condition_name "Lung Cancer Stage IV, Advanced Solid Tumor, Cancer" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/metal-allergy> a ctkg:Condition ;
+    ctkg:condition_name "Metal Allergy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/myelodysplastic-syndrome-neoplasm> a ctkg:Condition ;
+    ctkg:condition_name "Myelodysplastic Syndrome/Neoplasm" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/myelodysplastic-syndromes> a ctkg:Condition ;
+    ctkg:condition_name "Myelodysplastic Syndromes" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/nervous-system-disease> a ctkg:Condition ;
+    ctkg:condition_name "Nervous System Disease" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/nickel-eczema> a ctkg:Condition ;
+    ctkg:condition_name "Nickel; Eczema" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/nickel-sensitivity> a ctkg:Condition ;
+    ctkg:condition_name "Nickel Sensitivity" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/non-small-cell-lung-cancer-nsclc> a ctkg:Condition ;
+    ctkg:condition_name "Non-Small Cell Lung Cancer, NSCLC" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/nsclc> a ctkg:Condition ;
+    ctkg:condition_name "NSCLC" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/oxidative-stress> a ctkg:Condition ;
+    ctkg:condition_name "Oxidative Stress" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/paroxysmal-hemicrania> a ctkg:Condition ;
+    ctkg:condition_name "Paroxysmal Hemicrania" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/pediatric-congenital-heart-disease> a ctkg:Condition ;
+    ctkg:condition_name "Pediatric Congenital Heart Disease" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/pollution-exposure> a ctkg:Condition ;
+    ctkg:condition_name "Pollution; Exposure" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/pollution-related-respiratory-disorder> a ctkg:Condition ;
+    ctkg:condition_name "Pollution Related Respiratory Disorder" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/ras-g12d-mutated-nsclc> a ctkg:Condition ;
+    ctkg:condition_name "RAS G12D-mutated NSCLC" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/respiratory-injury> a ctkg:Condition ;
+    ctkg:condition_name "Respiratory Injury" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/retinal-dystrophies> a ctkg:Condition ;
+    ctkg:condition_name "Retinal Dystrophies" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/risk-reduction> a ctkg:Condition ;
+    ctkg:condition_name "Risk Reduction" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/short-lasting-unilateral-neuralgiform-headache-attacks> a ctkg:Condition ;
+    ctkg:condition_name "Short Lasting Unilateral Neuralgiform Headache Attacks" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/sunct> a ctkg:Condition ;
+    ctkg:condition_name "SUNCT" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/systemic-lupus-erythematosus> a ctkg:Condition ;
+    ctkg:condition_name "Systemic Lupus Erythematosus" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/trigeminal-autonomic-cephalalgias> a ctkg:Condition ;
+    ctkg:condition_name "Trigeminal Autonomic Cephalalgias" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/vomiting-cyclical> a ctkg:Condition ;
+    ctkg:condition_name "Vomiting; Cyclical" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/acetyl-l-carnitine> a ctkg:Intervention ;
+    ctkg:intervention_name "Acetyl-l-carnitine" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/age-estimation-control-task> a ctkg:Intervention ;
+    ctkg:intervention_name "Age Estimation control task" ;
+    ctkg:intervention_type "BEHAVIORAL" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/astx030-cedazuridine-azacitidine> a ctkg:Intervention ;
+    ctkg:intervention_name "ASTX030 (cedazuridine + azacitidine)" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/azacitidine> a ctkg:Intervention ;
+    ctkg:intervention_name "Azacitidine" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/azd0486> a ctkg:Intervention ;
+    ctkg:intervention_name "AZD0486" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/carboplatin> a ctkg:Intervention ;
+    ctkg:intervention_name "Carboplatin" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/cedazuridine> a ctkg:Intervention ;
+    ctkg:intervention_name "Cedazuridine" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/cisplatin> a ctkg:Intervention ;
+    ctkg:intervention_name "Cisplatin" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/cmp-002> a ctkg:Intervention ;
+    ctkg:intervention_name "CMP-002" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/collection-of-environmental-biological-and-clinical-data> a ctkg:Intervention ;
+    ctkg:intervention_name "Collection of environmental, biological, and clinical data" ;
+    ctkg:intervention_type "DIAGNOSTIC_TEST" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/eci830> a ctkg:Intervention ;
+    ctkg:intervention_name "ECI830" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/evaluation-of-circulating-donor-free-dna-in-the-recipient-s-blood-dd-cfdna-donor-derived-cell-free-dna> a ctkg:Intervention ;
+    ctkg:intervention_name "Evaluation of circulating donor free DNA in the recipient's blood (Dd-cfDNA: donor-derived cell free DNA)" ;
+    ctkg:intervention_type "GENETIC" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/fulvestrant> a ctkg:Intervention ;
+    ctkg:intervention_name "fulvestrant" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/gsk5926371> a ctkg:Intervention ;
+    ctkg:intervention_name "GSK5926371" ;
+    ctkg:intervention_type "BIOLOGICAL" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/indigo-aspiration-system> a ctkg:Intervention ;
+    ctkg:intervention_name "Indigo Aspiration System" ;
+    ctkg:intervention_type "DEVICE" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/lifeline-task> a ctkg:Intervention ;
+    ctkg:intervention_name "Lifeline task" ;
+    ctkg:intervention_type "BEHAVIORAL" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/mental-time-travel-task> a ctkg:Intervention ;
+    ctkg:intervention_name "Mental Time Travel task" ;
+    ctkg:intervention_type "BEHAVIORAL" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/normast-3-a-food-for-special-medical-purposes-fsmp-containing-co-micronized-palmitoylethanolamide-pea-with-rutin-and-hydroxytyrosol-it-is-designed-to-support-the-management-of-diabetic-polyneu> a ctkg:Intervention ;
+    ctkg:intervention_name "Normast® 3 - a food for special medical purposes (FSMP) containing co-micronized palmitoylethanolamide (PEA) with rutin and hydroxytyrosol. It is designed to support the management of diabetic polyneu" ;
+    ctkg:intervention_type "DIETARY_SUPPLEMENT" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/optical-coherence-tomography-oct> a ctkg:Intervention ;
+    ctkg:intervention_name "Optical coherence tomography (OCT)" ;
+    ctkg:intervention_type "DIAGNOSTIC_TEST" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/pembrolizumab> a ctkg:Intervention ;
+    ctkg:intervention_name "Pembrolizumab" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/pemetrexed> a ctkg:Intervention ;
+    ctkg:intervention_name "Pemetrexed" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/questionnaire-clinical-examination> a ctkg:Intervention ;
+    ctkg:intervention_name "Questionnaire, clinical examination" ;
+    ctkg:intervention_type "OTHER" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/r-mini-chop> a ctkg:Intervention ;
+    ctkg:intervention_name "R-mini-CHOP" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/ribociclib> a ctkg:Intervention ;
+    ctkg:intervention_name "ribociclib" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/rmc-6236> a ctkg:Intervention ;
+    ctkg:intervention_name "RMC-6236" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/rmc-6291> a ctkg:Intervention ;
+    ctkg:intervention_name "RMC-6291" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/rmc-9805> a ctkg:Intervention ;
+    ctkg:intervention_name "RMC-9805" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/sham-prick> a ctkg:Intervention ;
+    ctkg:intervention_name "Sham-prick" ;
+    ctkg:intervention_type "OTHER" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/transcutaneal-electrical-nerve-stimulation> a ctkg:Intervention ;
+    ctkg:intervention_name "Transcutaneal Electrical Nerve Stimulation" ;
+    ctkg:intervention_type "OTHER" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/venetoclax> a ctkg:Intervention ;
+    ctkg:intervention_name "Venetoclax" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/a-o-u-citta-della-salute-e-della-scienza-di-torino-ospedale-molinette-torino-italy> a ctkg:Site ;
+    ctkg:city "Torino" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "A.O.U. Citta della Salute e della Scienza di Torino - Ospedale Molinette" ;
+    ctkg:site_id "a-o-u-citta-della-salute-e-della-scienza-di-torino-ospedale-molinette-torino-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/a-o-u-san-luigi-gonzaga-orbassano-scdu-oncologia-medica-orbassano-italy> a ctkg:Site ;
+    ctkg:city "Orbassano" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "A.O.U. San Luigi Gonzaga-Orbassano - SCDU Oncologia Medica" ;
+    ctkg:site_id "a-o-u-san-luigi-gonzaga-orbassano-scdu-oncologia-medica-orbassano-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/a-s-p-palermo-villa-delle-ginestre-hospital-palermo-italy> a ctkg:Site ;
+    ctkg:city "Palermo" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "A.S.P. Palermo, Villa delle Ginestre Hospital" ;
+    ctkg:site_id "a-s-p-palermo-villa-delle-ginestre-hospital-palermo-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/aou-di-modena-nuovo-ospedale-civile-s-agostino-estense-di-modena-ospedale-di-baggiovara-modena-italy> a ctkg:Site ;
+    ctkg:city "Modena" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "AOU di Modena Nuovo Ospedale Civile S. Agostino Estense di Modena - Ospedale di Baggiovara" ;
+    ctkg:site_id "aou-di-modena-nuovo-ospedale-civile-s-agostino-estense-di-modena-ospedale-di-baggiovara-modena-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/asst-degli-spedali-civili-di-brescia-brescia-italy> a ctkg:Site ;
+    ctkg:city "Brescia" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "ASST Degli Spedali Civili di Brescia" ;
+    ctkg:site_id "asst-degli-spedali-civili-di-brescia-brescia-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/asst-grande-ospedale-metropolitano-niguarda-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "ASST Grande Ospedale Metropolitano Niguarda" ;
+    ctkg:site_id "asst-grande-ospedale-metropolitano-niguarda-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/az-ospedaliero-universitaria-ospedali-riuniti-di-trieste-trieste-italy> a ctkg:Site ;
+    ctkg:city "Trieste" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Az. Ospedaliero-Universitaria \"Ospedali Riuniti\" di Trieste" ;
+    ctkg:site_id "az-ospedaliero-universitaria-ospedali-riuniti-di-trieste-trieste-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedale-universit-di-padova-unit-di-neurologia-clinica-padova-italy> a ctkg:Site ;
+    ctkg:city "Padova" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedale-Università di Padova, Unità di Neurologia Clinica" ;
+    ctkg:site_id "azienda-ospedale-universit-di-padova-unit-di-neurologia-clinica-padova-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-dei-colli-ospedale-monaldi-naples-italy> a ctkg:Site ;
+    ctkg:city "Naples" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda ospedaliera dei Colli - Ospedale Monaldi" ;
+    ctkg:site_id "azienda-ospedaliera-dei-colli-ospedale-monaldi-naples-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-di-perugia-perugia-italy> a ctkg:Site ;
+    ctkg:city "Perugia" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliera di Perugia" ;
+    ctkg:site_id "azienda-ospedaliera-di-perugia-perugia-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-ordine-mauriziano-di-torino-torino-italy> a ctkg:Site ;
+    ctkg:city "Torino" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliera Ordine Mauriziano di Torino" ;
+    ctkg:site_id "azienda-ospedaliera-ordine-mauriziano-di-torino-torino-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-universitaria-federico-ii-di-napoli-naples-italy> a ctkg:Site ;
+    ctkg:city "Naples" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliera Universitaria Federico II Di Napoli" ;
+    ctkg:site_id "azienda-ospedaliera-universitaria-federico-ii-di-napoli-naples-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-universitaria-luigi-vanvitelli-dipartimento-di-scienze-mediche-e-chirurgiche-avanzate-naples-italy> a ctkg:Site ;
+    ctkg:city "Naples" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliera Universitaria \"Luigi Vanvitelli\", Dipartimento di Scienze mediche e chirurgiche avanzate" ;
+    ctkg:site_id "azienda-ospedaliera-universitaria-luigi-vanvitelli-dipartimento-di-scienze-mediche-e-chirurgiche-avanzate-naples-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliera-universitaria-meyer-irccs-florence-italy> a ctkg:Site ;
+    ctkg:city "Florence" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliera Universitaria Meyer IRCCS" ;
+    ctkg:site_id "azienda-ospedaliera-universitaria-meyer-irccs-florence-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-careggi-florence-italy> a ctkg:Site ;
+    ctkg:city "Florence" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliero - Universitaria Careggi" ;
+    ctkg:site_id "azienda-ospedaliero-universitaria-careggi-florence-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-citta-della-salute-e-della-scienza-di-torino-torino-italy> a ctkg:Site ;
+    ctkg:city "Torino" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliero-Universitaria Citta della Salute e della Scienza di Torino" ;
+    ctkg:site_id "azienda-ospedaliero-universitaria-citta-della-salute-e-della-scienza-di-torino-torino-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-di-bologna-policlinico-sant-orsola-malpighi-bologna-italy> a ctkg:Site ;
+    ctkg:city "Bologna" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliero-Universitaria di Bologna - Policlinico Sant Orsola-Malpighi" ;
+    ctkg:site_id "azienda-ospedaliero-universitaria-di-bologna-policlinico-sant-orsola-malpighi-bologna-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-maggiore-della-carit-di-novara-novara-italy> a ctkg:Site ;
+    ctkg:city "Novara" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliero-Universitaria Maggiore della Carità di Novara" ;
+    ctkg:site_id "azienda-ospedaliero-universitaria-maggiore-della-carit-di-novara-novara-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-maggiore-della-carit-novara-italy> a ctkg:Site ;
+    ctkg:city "Novara" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliero-Universitaria Maggiore della Carità" ;
+    ctkg:site_id "azienda-ospedaliero-universitaria-maggiore-della-carit-novara-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-pisana-dipartimento-di-medicina-clinica-e-sperimentale-pisa-italy> a ctkg:Site ;
+    ctkg:city "Pisa" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliero Universitaria Pisana, Dipartimento di Medicina Clinica e Sperimentale" ;
+    ctkg:site_id "azienda-ospedaliero-universitaria-pisana-dipartimento-di-medicina-clinica-e-sperimentale-pisa-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-pisana-pisa-italy> a ctkg:Site ;
+    ctkg:city "Pisa" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliero Universitaria Pisana" ;
+    ctkg:site_id "azienda-ospedaliero-universitaria-pisana-pisa-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-ospedaliero-universitaria-policlinico-umberto-i-universit-di-roma-la-sapienza-roma-italy> a ctkg:Site ;
+    ctkg:city "Roma" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Ospedaliero-Universitaria Policlinico Umberto I - Università di Roma \"La Sapienza\"" ;
+    ctkg:site_id "azienda-ospedaliero-universitaria-policlinico-umberto-i-universit-di-roma-la-sapienza-roma-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/azienda-socio-sanitaria-territoriale-papa-giovanni-xxiii-dipartimento-di-neurologia-bergamo-italy> a ctkg:Site ;
+    ctkg:city "Bergamo" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Azienda Socio Sanitaria Territoriale Papa Giovanni XXIII, Dipartimento di Neurologia" ;
+    ctkg:site_id "azienda-socio-sanitaria-territoriale-papa-giovanni-xxiii-dipartimento-di-neurologia-bergamo-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/department-of-human-neuroscience-rome-italy> a ctkg:Site ;
+    ctkg:city "Rome" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Department of Human Neuroscience" ;
+    ctkg:site_id "department-of-human-neuroscience-rome-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/don-gnocchi-foundation-rome-italy> a ctkg:Site ;
+    ctkg:city "Rome" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Don Gnocchi Foundation" ;
+    ctkg:site_id "don-gnocchi-foundation-rome-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-irccs-ca-granda-ospedale-maggiore-policlinico-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico" ;
+    ctkg:site_id "fondazione-irccs-ca-granda-ospedale-maggiore-policlinico-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-irccs-istituto-nazionale-dei-tumori-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione IRCCS Istituto Nazionale dei tumori" ;
+    ctkg:site_id "fondazione-irccs-istituto-nazionale-dei-tumori-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-irccs-istituto-neurologico-carlo-besta-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione IRCCS Istituto Neurologico Carlo Besta" ;
+    ctkg:site_id "fondazione-irccs-istituto-neurologico-carlo-besta-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-mondino-istituto-neurologico-nazionale-a-carattere-scientifico-irccs-pavia-italy> a ctkg:Site ;
+    ctkg:city "Pavia" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione Mondino Istituto Neurologico Nazionale a Carattere Scientifico IRCCS" ;
+    ctkg:site_id "fondazione-mondino-istituto-neurologico-nazionale-a-carattere-scientifico-irccs-pavia-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-poliambulanza-istituto-ospedaliero-brescia-italy> a ctkg:Site ;
+    ctkg:city "Brescia" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione Poliambulanza Istituto Ospedaliero" ;
+    ctkg:site_id "fondazione-poliambulanza-istituto-ospedaliero-brescia-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-policlinico-gemelli-irccs-roma-italy> a ctkg:Site ;
+    ctkg:city "Roma" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione Policlinico Gemelli IRCCS" ;
+    ctkg:site_id "fondazione-policlinico-gemelli-irccs-roma-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-policlinico-universitario-a-gemelli-irccs-roma-italy> a ctkg:Site ;
+    ctkg:city "Roma" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione Policlinico Universitario A. Gemelli IRCCS" ;
+    ctkg:site_id "fondazione-policlinico-universitario-a-gemelli-irccs-roma-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-policlinico-universitario-a-gemelli-rome-rome-italy> a ctkg:Site ;
+    ctkg:city "Rome" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione Policlinico Universitario A Gemelli-Rome" ;
+    ctkg:site_id "fondazione-policlinico-universitario-a-gemelli-rome-rome-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-ptv-policlinico-tor-vergata-roma-italy> a ctkg:Site ;
+    ctkg:city "Roma" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione PTV - Policlinico Tor Vergata" ;
+    ctkg:site_id "fondazione-ptv-policlinico-tor-vergata-roma-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-serena-onlus-centro-clinico-nemo-ancona-torrette-italy> a ctkg:Site ;
+    ctkg:city "Torrette" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione Serena ONLUS - Centro Clinico NeMO Ancona" ;
+    ctkg:site_id "fondazione-serena-onlus-centro-clinico-nemo-ancona-torrette-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-serena-onlus-centro-clinico-nemo-brescia-brescia-italy> a ctkg:Site ;
+    ctkg:city "Brescia" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione Serena ONLUS Centro Clinico NEMO Brescia" ;
+    ctkg:site_id "fondazione-serena-onlus-centro-clinico-nemo-brescia-brescia-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-serena-onlus-centro-clinico-nemo-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione Serena ONLUS centro clinico NEMO" ;
+    ctkg:site_id "fondazione-serena-onlus-centro-clinico-nemo-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/fondazione-serena-onlus-centro-clinico-nemo-trento-pergine-valsugana-italy> a ctkg:Site ;
+    ctkg:city "Pergine Valsugana" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Fondazione Serena ONLUS-Centro Clinico NEMO Trento" ;
+    ctkg:site_id "fondazione-serena-onlus-centro-clinico-nemo-trento-pergine-valsugana-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/gsk-investigational-site-cona-italy> a ctkg:Site ;
+    ctkg:city "Cona" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "GSK Investigational Site" ;
+    ctkg:site_id "gsk-investigational-site-cona-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/instituto-europeo-di-oncologia-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Instituto Europeo Di Oncologia" ;
+    ctkg:site_id "instituto-europeo-di-oncologia-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/irccs-instituto-nazionale-tumori-ragina-elena-rome-italy> a ctkg:Site ;
+    ctkg:city "Rome" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "IRCCS Instituto Nazionale tumori Ragina Elena" ;
+    ctkg:site_id "irccs-instituto-nazionale-tumori-ragina-elena-rome-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/irccs-policlinico-san-donato-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "IRCCS Policlinico San Donato" ;
+    ctkg:site_id "irccs-policlinico-san-donato-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/istituti-clinici-scientifici-maugeri-castel-goffredo-italy> a ctkg:Site ;
+    ctkg:city "Castel Goffredo" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Istituti Clinici Scientifici Maugeri" ;
+    ctkg:site_id "istituti-clinici-scientifici-maugeri-castel-goffredo-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/istituto-auxologico-italiano-irccs-dipartimento-di-neurologia-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Istituto Auxologico Italiano, IRCCS Dipartimento di Neurologia" ;
+    ctkg:site_id "istituto-auxologico-italiano-irccs-dipartimento-di-neurologia-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/istituto-europeo-di-oncologia-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Istituto Europeo di Oncologia" ;
+    ctkg:site_id "istituto-europeo-di-oncologia-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/istituto-romagnolo-per-lo-studio-dei-tumori-dino-amadori-irst-s-r-l-meldola-italy> a ctkg:Site ;
+    ctkg:city "Meldola" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Istituto Romagnolo per lo Studio dei Tumori \"Dino Amadori\" - IRST S.r.l" ;
+    ctkg:site_id "istituto-romagnolo-per-lo-studio-dei-tumori-dino-amadori-irst-s-r-l-meldola-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/novartis-investigative-site-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Novartis Investigative Site" ;
+    ctkg:site_id "novartis-investigative-site-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/novartis-investigative-site-modena-italy> a ctkg:Site ;
+    ctkg:city "Modena" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Novartis Investigative Site" ;
+    ctkg:site_id "novartis-investigative-site-modena-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/oculista-ospedale-parma-parma-italy> a ctkg:Site ;
+    ctkg:city "Parma" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Oculista Ospedale Parma" ;
+    ctkg:site_id "oculista-ospedale-parma-parma-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-c-foncello-di-treviso-treviso-italy> a ctkg:Site ;
+    ctkg:city "Treviso" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Ospedale Cà Foncello di Treviso" ;
+    ctkg:site_id "ospedale-c-foncello-di-treviso-treviso-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-citt-di-lecce-lecce-italy> a ctkg:Site ;
+    ctkg:city "Lecce" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Ospedale Città di Lecce" ;
+    ctkg:site_id "ospedale-citt-di-lecce-lecce-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-del-cuore-g-pasquinucci-massa-italy> a ctkg:Site ;
+    ctkg:city "Massa" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Ospedale del Cuore \"G. Pasquinucci\"" ;
+    ctkg:site_id "ospedale-del-cuore-g-pasquinucci-massa-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-pediatrico-bambino-gesu-rome-italy> a ctkg:Site ;
+    ctkg:city "Rome" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Ospedale Pediatrico Bambino Gesu" ;
+    ctkg:site_id "ospedale-pediatrico-bambino-gesu-rome-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-policlinico-san-martino-genova-genoa-italy> a ctkg:Site ;
+    ctkg:city "Genoa" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Ospedale Policlinico San Martino, Genova" ;
+    ctkg:site_id "ospedale-policlinico-san-martino-genova-genoa-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-riuniti-ancona-ancona-italy> a ctkg:Site ;
+    ctkg:city "Ancona" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Ospedale Riuniti Ancona" ;
+    ctkg:site_id "ospedale-riuniti-ancona-ancona-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-san-bortolo-vicenza-italy> a ctkg:Site ;
+    ctkg:city "Vicenza" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Ospedale San Bortolo" ;
+    ctkg:site_id "ospedale-san-bortolo-vicenza-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-santa-maria-delle-croci-di-ravenna-ravenna-italy> a ctkg:Site ;
+    ctkg:city "Ravenna" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Ospedale Santa Maria delle Croci di Ravenna" ;
+    ctkg:site_id "ospedale-santa-maria-delle-croci-di-ravenna-ravenna-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/ospedale-santa-maria-delle-croci-ravenna-italy> a ctkg:Site ;
+    ctkg:city "Ravenna" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Ospedale Santa Maria Delle Croci" ;
+    ctkg:site_id "ospedale-santa-maria-delle-croci-ravenna-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/policlinico-paolo-giaccone-palermo-italy> a ctkg:Site ;
+    ctkg:city "Palermo" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Policlinico Paolo Giaccone" ;
+    ctkg:site_id "policlinico-paolo-giaccone-palermo-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/policlinico-s-orsola-malpighi-bologna-italy> a ctkg:Site ;
+    ctkg:city "Bologna" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Policlinico S.Orsola-Malpighi" ;
+    ctkg:site_id "policlinico-s-orsola-malpighi-bologna-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/research-site-bologna-italy> a ctkg:Site ;
+    ctkg:city "Bologna" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Research Site" ;
+    ctkg:site_id "research-site-bologna-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/research-site-milan-italy> a ctkg:Site ;
+    ctkg:city "Milan" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Research Site" ;
+    ctkg:site_id "research-site-milan-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/research-site-naples-italy> a ctkg:Site ;
+    ctkg:city "Naples" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Research Site" ;
+    ctkg:site_id "research-site-naples-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/san-camillo-forlanini-hospital-center-for-neuromuscolar-and-neurological-rare-diseases-unit-of-neurology-and-neurophysiopathology-roma-italy> a ctkg:Site ;
+    ctkg:city "Roma" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "San Camillo Forlanini Hospital, Center for Neuromuscolar and Neurological Rare Diseases, Unit of Neurology and Neurophysiopathology" ;
+    ctkg:site_id "san-camillo-forlanini-hospital-center-for-neuromuscolar-and-neurological-rare-diseases-unit-of-neurology-and-neurophysiopathology-roma-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/umberto-i-policlinico-di-roma-roma-italy> a ctkg:Site ;
+    ctkg:city "Roma" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Umberto I - Policlinico di Roma" ;
+    ctkg:site_id "umberto-i-policlinico-di-roma-roma-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/universit-di-bologna-bologna-italy> a ctkg:Site ;
+    ctkg:city "Bologna" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "Università di Bologna" ;
+    ctkg:site_id "universit-di-bologna-bologna-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/astrazeneca> a ctkg:Sponsor ;
+    ctkg:sponsor_class "INDUSTRY" ;
+    ctkg:sponsor_name "AstraZeneca" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/camp4-therapeutics-corporation> a ctkg:Sponsor ;
+    ctkg:sponsor_class "INDUSTRY" ;
+    ctkg:sponsor_name "CAMP4 Therapeutics Corporation" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/campus-bio-medico-university> a ctkg:Sponsor ;
+    ctkg:sponsor_class "OTHER" ;
+    ctkg:sponsor_name "Campus Bio-Medico University" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/corcym-s-r-l> a ctkg:Sponsor ;
+    ctkg:sponsor_class "INDUSTRY" ;
+    ctkg:sponsor_name "Corcym S.r.l" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/european-institute-of-oncology> a ctkg:Sponsor ;
+    ctkg:sponsor_class "OTHER" ;
+    ctkg:sponsor_name "European Institute of Oncology" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/fondazione-i-r-c-c-s-istituto-neurologico-carlo-besta> a ctkg:Sponsor ;
+    ctkg:sponsor_class "OTHER" ;
+    ctkg:sponsor_name "Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/glaxosmithkline> a ctkg:Sponsor ;
+    ctkg:sponsor_class "INDUSTRY" ;
+    ctkg:sponsor_name "GlaxoSmithKline" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/institute-of-molecular-and-clinical-ophthalmology-basel> a ctkg:Sponsor ;
+    ctkg:sponsor_class "OTHER" ;
+    ctkg:sponsor_name "Institute of Molecular and Clinical Ophthalmology Basel" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/istituti-clinici-scientifici-maugeri-spa> a ctkg:Sponsor ;
+    ctkg:sponsor_class "OTHER" ;
+    ctkg:sponsor_name "Istituti Clinici Scientifici Maugeri SpA" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/mario-negri-institute-for-pharmacological-research> a ctkg:Sponsor ;
+    ctkg:sponsor_class "OTHER" ;
+    ctkg:sponsor_name "Mario Negri Institute for Pharmacological Research" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/novartis-pharmaceuticals> a ctkg:Sponsor ;
+    ctkg:sponsor_class "INDUSTRY" ;
+    ctkg:sponsor_name "Novartis Pharmaceuticals" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/penumbra-inc> a ctkg:Sponsor ;
+    ctkg:sponsor_class "INDUSTRY" ;
+    ctkg:sponsor_name "Penumbra Inc." .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/revolution-medicines-inc> a ctkg:Sponsor ;
+    ctkg:sponsor_class "INDUSTRY" ;
+    ctkg:sponsor_name "Revolution Medicines, Inc." .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/taiho-oncology-inc> a ctkg:Sponsor ;
+    ctkg:sponsor_class "INDUSTRY" ;
+    ctkg:sponsor_name "Taiho Oncology, Inc." .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/university-of-roma-la-sapienza> a ctkg:Sponsor ;
+    ctkg:sponsor_class "OTHER" ;
+    ctkg:sponsor_name "University of Roma La Sapienza" .
+
+mesh:D001927 a ctkg:MeshTerm ;
+    rdfs:label "Brain Diseases" ;
+    ctkg:mesh_id "D001927" ;
+    ctkg:term "Brain Diseases" .
+
+mesh:D001941 a ctkg:MeshTerm ;
+    rdfs:label "Breast Diseases" ;
+    ctkg:mesh_id "D001941" ;
+    ctkg:term "Breast Diseases" .
+
+mesh:D001943 a ctkg:MeshTerm ;
+    rdfs:label "Breast Neoplasms" ;
+    ctkg:mesh_id "D001943" ;
+    ctkg:term "Breast Neoplasms" .
+
+mesh:D002289 a ctkg:MeshTerm ;
+    rdfs:label "Carcinoma, Non-Small-Cell Lung" ;
+    ctkg:mesh_id "D002289" ;
+    ctkg:term "Carcinoma, Non-Small-Cell Lung" .
+
+mesh:D002318 a ctkg:MeshTerm ;
+    rdfs:label "Cardiovascular Diseases" ;
+    ctkg:mesh_id "D002318" ;
+    ctkg:term "Cardiovascular Diseases" .
+
+mesh:D004066 a ctkg:MeshTerm ;
+    rdfs:label "Digestive System Diseases" ;
+    ctkg:mesh_id "D004066" ;
+    ctkg:term "Digestive System Diseases" .
+
+mesh:D005128 a ctkg:MeshTerm ;
+    rdfs:label "Eye Diseases" ;
+    ctkg:mesh_id "D005128" ;
+    ctkg:term "Eye Diseases" .
+
+mesh:D005767 a ctkg:MeshTerm ;
+    rdfs:label "Gastrointestinal Diseases" ;
+    ctkg:mesh_id "D005767" ;
+    ctkg:term "Gastrointestinal Diseases" .
+
+mesh:D006331 a ctkg:MeshTerm ;
+    rdfs:label "Heart Diseases" ;
+    ctkg:mesh_id "D006331" ;
+    ctkg:term "Heart Diseases" .
+
+mesh:D007154 a ctkg:MeshTerm ;
+    rdfs:label "Immune System Diseases" ;
+    ctkg:mesh_id "D007154" ;
+    ctkg:term "Immune System Diseases" .
+
+mesh:D008659 a ctkg:MeshTerm ;
+    rdfs:label "Metabolic Diseases" ;
+    ctkg:mesh_id "D008659" ;
+    ctkg:term "Metabolic Diseases" .
+
+mesh:D009750 a ctkg:MeshTerm ;
+    rdfs:label "Nutritional and Metabolic Diseases" ;
+    ctkg:mesh_id "D009750" ;
+    ctkg:term "Nutritional and Metabolic Diseases" .
+
+mesh:D010335 a ctkg:MeshTerm ;
+    rdfs:label "Pathologic Processes" ;
+    ctkg:mesh_id "D010335" ;
+    ctkg:term "Pathologic Processes" .
+
+mesh:D012816 a ctkg:MeshTerm ;
+    rdfs:label "Signs and Symptoms" ;
+    ctkg:mesh_id "D012816" ;
+    ctkg:term "Signs and Symptoms" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/cardiovascular-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Cardiovascular Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/digestive-system-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Digestive System Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/eye-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Eye Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/immune-system-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Immune System Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/nutritional-and-metabolic-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Nutritional and Metabolic Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/condition/functional-gastrointestinal-disorders> a ctkg:Condition ;
+    ctkg:condition_name "Functional Gastrointestinal Disorders" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/intervention/placebo> a ctkg:Intervention ;
+    ctkg:intervention_name "Placebo" ;
+    ctkg:intervention_type "DRUG" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/fondazione-policlinico-universitario-agostino-gemelli-irccs> a ctkg:Sponsor ;
+    ctkg:sponsor_class "OTHER" ;
+    ctkg:sponsor_name "Fondazione Policlinico Universitario Agostino Gemelli IRCCS" .
+
+mesh:D001984 a ctkg:MeshTerm ;
+    rdfs:label "Bronchial Neoplasms" ;
+    ctkg:mesh_id "D001984" ;
+    ctkg:term "Bronchial Neoplasms" .
+
+mesh:D002283 a ctkg:MeshTerm ;
+    rdfs:label "Carcinoma, Bronchogenic" ;
+    ctkg:mesh_id "D002283" ;
+    ctkg:term "Carcinoma, Bronchogenic" .
+
+mesh:D002493 a ctkg:MeshTerm ;
+    rdfs:label "Central Nervous System Diseases" ;
+    ctkg:mesh_id "D002493" ;
+    ctkg:term "Central Nervous System Diseases" .
+
+mesh:D008171 a ctkg:MeshTerm ;
+    rdfs:label "Lung Diseases" ;
+    ctkg:mesh_id "D008171" ;
+    ctkg:term "Lung Diseases" .
+
+mesh:D008175 a ctkg:MeshTerm ;
+    rdfs:label "Lung Neoplasms" ;
+    ctkg:mesh_id "D008175" ;
+    ctkg:term "Lung Neoplasms" .
+
+mesh:D009358 a ctkg:MeshTerm ;
+    rdfs:label "Congenital, Hereditary, and Neonatal Diseases and Abnormalities" ;
+    ctkg:mesh_id "D009358" ;
+    ctkg:term "Congenital, Hereditary, and Neonatal Diseases and Abnormalities" .
+
+mesh:D009468 a ctkg:MeshTerm ;
+    rdfs:label "Neuromuscular Diseases" ;
+    ctkg:mesh_id "D009468" ;
+    ctkg:term "Neuromuscular Diseases" .
+
+mesh:D012140 a ctkg:MeshTerm ;
+    rdfs:label "Respiratory Tract Diseases" ;
+    ctkg:mesh_id "D012140" ;
+    ctkg:term "Respiratory Tract Diseases" .
+
+mesh:D012142 a ctkg:MeshTerm ;
+    rdfs:label "Respiratory Tract Neoplasms" ;
+    ctkg:mesh_id "D012142" ;
+    ctkg:term "Respiratory Tract Neoplasms" .
+
+mesh:D012871 a ctkg:MeshTerm ;
+    rdfs:label "Skin Diseases" ;
+    ctkg:mesh_id "D012871" ;
+    ctkg:term "Skin Diseases" .
+
+mesh:D013899 a ctkg:MeshTerm ;
+    rdfs:label "Thoracic Neoplasms" ;
+    ctkg:mesh_id "D013899" ;
+    ctkg:term "Thoracic Neoplasms" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/congenital-hereditary-and-neonatal-diseases-and-abnormalities> a ctkg:MedicalArea ;
+    ctkg:area_name "Congenital, Hereditary, and Neonatal Diseases and Abnormalities" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/respiratory-tract-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Respiratory Tract Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/site/irccs-azienda-ospedaliero-universitaria-di-bologna-bologna-italy> a ctkg:Site ;
+    ctkg:city "Bologna" ;
+    ctkg:country "Italy" ;
+    ctkg:facility "IRCCS Azienda Ospedaliero-Universitaria di Bologna" ;
+    ctkg:site_id "irccs-azienda-ospedaliero-universitaria-di-bologna-bologna-italy" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/sponsor/irccs-azienda-ospedaliero-universitaria-di-bologna> a ctkg:Sponsor ;
+    ctkg:sponsor_class "OTHER" ;
+    ctkg:sponsor_name "IRCCS Azienda Ospedaliero-Universitaria di Bologna" .
+
+mesh:D009371 a ctkg:MeshTerm ;
+    rdfs:label "Neoplasms by Site" ;
+    ctkg:mesh_id "D009371" ;
+    ctkg:term "Neoplasms by Site" .
+
+mesh:D013568 a ctkg:MeshTerm ;
+    rdfs:label "Pathological Conditions, Signs and Symptoms" ;
+    ctkg:mesh_id "D013568" ;
+    ctkg:term "Pathological Conditions, Signs and Symptoms" .
+
+mesh:D017437 a ctkg:MeshTerm ;
+    rdfs:label "Skin and Connective Tissue Diseases" ;
+    ctkg:mesh_id "D017437" ;
+    ctkg:term "Skin and Connective Tissue Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/pathological-conditions-signs-and-symptoms> a ctkg:MedicalArea ;
+    ctkg:area_name "Pathological Conditions, Signs and Symptoms" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/skin-and-connective-tissue-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Skin and Connective Tissue Diseases" .
+
+mesh:D009369 a ctkg:MeshTerm ;
+    rdfs:label "Neoplasms" ;
+    ctkg:mesh_id "D009369" ;
+    ctkg:term "Neoplasms" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/neoplasms> a ctkg:MedicalArea ;
+    ctkg:area_name "Neoplasms" .
+
+mesh:D009422 a ctkg:MeshTerm ;
+    rdfs:label "Nervous System Diseases" ;
+    ctkg:mesh_id "D009422" ;
+    ctkg:term "Nervous System Diseases" .
+
+<https://w3id.org/annarossi01/clinical-trials-kg/area/nervous-system-diseases> a ctkg:MedicalArea ;
+    ctkg:area_name "Nervous System Diseases" .
+

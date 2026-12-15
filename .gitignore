@@ -224,3 +224,4 @@ __marimo__/
 .venv/
 data/raw/
 data/processed/
+kg/clinical_trials.ttl

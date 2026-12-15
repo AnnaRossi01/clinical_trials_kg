@@ -1,0 +1,9 @@
+PREFIX ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/>
+
+# Q5: how many recruiting studies have PHASE3 among their phases?
+SELECT (COUNT(DISTINCT ?study) AS ?n)
+WHERE {
+  ?study a ctkg:Study ;
+         ctkg:overall_status "RECRUITING" ;
+         ctkg:phases "PHASE3" .
+}

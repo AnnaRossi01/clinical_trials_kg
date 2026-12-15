@@ -1,0 +1,11 @@
+PREFIX ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/>
+
+# Q1: how many studies are recruiting and have at least one site in Italy?
+# The values are tested in FILTER on purpose: it keeps rdflib fast on this query.
+SELECT (COUNT(DISTINCT ?study) AS ?n)
+WHERE {
+  ?study ctkg:sites ?site ;
+         ctkg:overall_status ?status .
+  ?site ctkg:country ?country .
+  FILTER (?status = "RECRUITING" && ?country = "Italy")
+}

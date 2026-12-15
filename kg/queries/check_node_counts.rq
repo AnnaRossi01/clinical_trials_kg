@@ -1,0 +1,7 @@
+PREFIX ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/>
+
+# Sanity check: how many nodes of each type are in the graph?
+SELECT ?type (COUNT(?node) AS ?n)
+WHERE { ?node a ?type }
+GROUP BY ?type
+ORDER BY ?type
