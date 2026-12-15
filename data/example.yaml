@@ -1,0 +1,17 @@
+studies:
+  - nct_id: NCT01234567
+    brief_title: Example trial
+    overall_status: RECRUITING
+    phases: [PHASE2, PHASE3]
+    lead_sponsor: Example Pharma
+    conditions: [Multiple Myeloma]
+    sites: [site-ospedale-x-bologna]
+sponsors:
+  - sponsor_name: Example Pharma
+condition_list:
+  - condition_name: Multiple Myeloma
+site_list:
+  - site_id: site-ospedale-x-bologna
+    facility: Ospedale X
+    city: Bologna
+    country: Italy

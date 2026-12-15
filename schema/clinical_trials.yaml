@@ -1,0 +1,196 @@
+id: https://w3id.org/annarossi01/clinical-trials-kg
+name: clinical_trials_kg
+title: Clinical trials knowledge graph
+description: >-
+  Recruiting clinical studies with at least one site in Italy,
+  from ClinicalTrials.gov (API v2).
+license: MIT
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ctkg: https://w3id.org/annarossi01/clinical-trials-kg/
+default_prefix: ctkg
+default_range: string
+
+imports:
+  - linkml:types
+
+classes:
+  Study:
+    description: A clinical study registered on ClinicalTrials.gov.
+    attributes:
+      nct_id:
+        identifier: true
+        pattern: "^NCT[0-9]{8}$"
+        description: ClinicalTrials.gov identifier, for example NCT01234567.
+      brief_title:
+        required: true
+      overall_status:
+        range: OverallStatus
+      phases:
+        range: Phase
+        multivalued: true
+      age_groups:
+        range: AgeGroup
+        multivalued: true
+        description: Standard age groups accepted (child, adult, older adult).
+      min_age_years:
+        range: float
+        description: Minimum age in years. Missing when the study sets no lower limit.
+      max_age_years:
+        range: float
+        description: Maximum age in years. Missing when the study sets no upper limit.
+      lead_sponsor:
+        range: Sponsor
+      conditions:
+        range: Condition
+        multivalued: true
+      condition_mesh_terms:
+        range: MeshTerm
+        multivalued: true
+        description: MeSH terms assigned to the study conditions.
+      condition_ancestors:
+        range: MeshTerm
+        multivalued: true
+        description: Broader MeSH terms above the condition terms.
+      medical_areas:
+        range: MedicalArea
+        multivalued: true
+        description: Top-level MeSH disease categories found among the MeSH terms.
+      interventions:
+        range: Intervention
+        multivalued: true
+      sites:
+        range: Site
+        multivalued: true
+        description: Sites located in Italy.
+
+  Sponsor:
+    description: Organisation that leads a study (company, hospital, university).
+    attributes:
+      sponsor_name:
+        identifier: true
+      sponsor_class:
+        range: SponsorClass
+
+  Condition:
+    description: Disease or health condition studied, as written by the sponsor.
+    attributes:
+      condition_name:
+        identifier: true
+
+  MeshTerm:
+    description: A MeSH (Medical Subject Headings) descriptor.
+    attributes:
+      mesh_id:
+        identifier: true
+      term:
+        required: true
+
+  MedicalArea:
+    description: One of the top-level MeSH disease categories listed in ontology/medical_areas.txt.
+    attributes:
+      area_name:
+        identifier: true
+
+  Intervention:
+    description: A drug, device, procedure or other intervention tested in a study.
+    attributes:
+      intervention_name:
+        identifier: true
+      intervention_type:
+        range: InterventionType
+
+  Site:
+    description: A hospital or institution where a study recruits participants.
+    attributes:
+      site_id:
+        identifier: true
+        description: Stable id built by the mapping script (facility, city, country).
+      facility:
+        description: Name of the hospital or institution.
+      city:
+      country:
+
+  StudyCollection:
+    description: Container for all records of one dataset.
+    tree_root: true
+    attributes:
+      studies:
+        range: Study
+        multivalued: true
+        inlined_as_list: true
+      sponsors:
+        range: Sponsor
+        multivalued: true
+        inlined_as_list: true
+      condition_list:
+        range: Condition
+        multivalued: true
+        inlined_as_list: true
+      mesh_term_list:
+        range: MeshTerm
+        multivalued: true
+        inlined_as_list: true
+      area_list:
+        range: MedicalArea
+        multivalued: true
+        inlined_as_list: true
+      intervention_list:
+        range: Intervention
+        multivalued: true
+        inlined_as_list: true
+      site_list:
+        range: Site
+        multivalued: true
+        inlined_as_list: true
+
+enums:
+  OverallStatus:
+    permissible_values:
+      RECRUITING:
+      NOT_YET_RECRUITING:
+      ENROLLING_BY_INVITATION:
+      ACTIVE_NOT_RECRUITING:
+      COMPLETED:
+      SUSPENDED:
+      TERMINATED:
+      WITHDRAWN:
+      UNKNOWN:
+  Phase:
+    permissible_values:
+      EARLY_PHASE1:
+      PHASE1:
+      PHASE2:
+      PHASE3:
+      PHASE4:
+      NA:
+  AgeGroup:
+    permissible_values:
+      CHILD:
+      ADULT:
+      OLDER_ADULT:
+  InterventionType:
+    permissible_values:
+      DRUG:
+      BIOLOGICAL:
+      DEVICE:
+      PROCEDURE:
+      RADIATION:
+      BEHAVIORAL:
+      GENETIC:
+      DIETARY_SUPPLEMENT:
+      COMBINATION_PRODUCT:
+      DIAGNOSTIC_TEST:
+      OTHER:
+  SponsorClass:
+    permissible_values:
+      NIH:
+      FED:
+      OTHER_GOV:
+      INDIV:
+      INDUSTRY:
+      NETWORK:
+      AMBIG:
+      OTHER:
+      UNKNOWN:

@@ -1,0 +1,2171 @@
+{
+ "studies": [
+  {
+   "nct_id": "NCT06726148",
+   "brief_title": "Study of ECI830 Single Agent or in Combination in Patients With Advanced HR+/HER2- Breast Cancer and in Patients With Other Advanced Solid Tumors",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "max_age_years": 100.0,
+   "lead_sponsor": "Novartis Pharmaceuticals",
+   "conditions": [
+    "Advanced HR+/HER2- Breast Cancer",
+    "Advanced CCNE1-amplified Solid Tumors",
+    "Extensive-stage Small Cell Lung Cancer"
+   ],
+   "condition_mesh_terms": [
+    "D055752",
+    "D001943"
+   ],
+   "condition_ancestors": [
+    "D002283",
+    "D001984",
+    "D008175",
+    "D012142",
+    "D013899",
+    "D009371",
+    "D009369",
+    "D008171",
+    "D012140",
+    "D001941",
+    "D012871",
+    "D017437"
+   ],
+   "medical_areas": [
+    "Neoplasms",
+    "Respiratory Tract Diseases",
+    "Skin and Connective Tissue Diseases"
+   ],
+   "interventions": [
+    "ECI830",
+    "ribociclib",
+    "fulvestrant"
+   ],
+   "sites": [
+    "novartis-investigative-site-milan-italy",
+    "novartis-investigative-site-modena-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT06031025",
+   "brief_title": "Prevalence and Natural History of Functional Gastrointestinal Disorders Among At-risk Infants.",
+   "overall_status": "RECRUITING",
+   "age_groups": [
+    "CHILD"
+   ],
+   "min_age_years": 0.25,
+   "max_age_years": 2.0,
+   "lead_sponsor": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+   "conditions": [
+    "Functional Gastrointestinal Disorders",
+    "Gastroesophageal Reflux",
+    "Constipation - Functional",
+    "Diarrhea",
+    "Dyschezia",
+    "Colic, Infantile",
+    "Vomiting; Cyclical"
+   ],
+   "condition_mesh_terms": [
+    "D005767",
+    "D005764",
+    "D003967",
+    "D003248",
+    "D003085",
+    "C536228"
+   ],
+   "condition_ancestors": [
+    "D004066",
+    "D015154",
+    "D003680",
+    "D004935",
+    "D012817",
+    "D012816",
+    "D013568",
+    "D007232",
+    "D009358"
+   ],
+   "medical_areas": [
+    "Congenital, Hereditary, and Neonatal Diseases and Abnormalities",
+    "Digestive System Diseases",
+    "Pathological Conditions, Signs and Symptoms"
+   ],
+   "interventions": [
+    "Questionnaire, clinical examination"
+   ],
+   "sites": [
+    "fondazione-policlinico-gemelli-irccs-roma-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT07371468",
+   "brief_title": "A Study of GSK5926371 in Participants With B-cell Driven Autoimmune Rheumatic Diseases (ARD)",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "PHASE1"
+   ],
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "max_age_years": 70.0,
+   "lead_sponsor": "GlaxoSmithKline",
+   "conditions": [
+    "Systemic Lupus Erythematosus"
+   ],
+   "condition_mesh_terms": [
+    "D008180",
+    "D001172",
+    "D009220",
+    "D012859"
+   ],
+   "condition_ancestors": [
+    "D003240",
+    "D017437",
+    "D001327",
+    "D007154",
+    "D001168",
+    "D007592",
+    "D009140",
+    "D012216",
+    "D009135",
+    "D009468",
+    "D009422",
+    "D014987",
+    "D012466",
+    "D009059",
+    "D009057",
+    "D015352",
+    "D007766",
+    "D005128"
+   ],
+   "medical_areas": [
+    "Eye Diseases",
+    "Immune System Diseases",
+    "Musculoskeletal Diseases",
+    "Nervous System Diseases",
+    "Skin and Connective Tissue Diseases"
+   ],
+   "interventions": [
+    "GSK5926371"
+   ],
+   "sites": [
+    "gsk-investigational-site-cona-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT06126315",
+   "brief_title": "Trial on the Biological and Clinical Effects of Acetyl-L-carnitine in ALS",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "PHASE2",
+    "PHASE3"
+   ],
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "lead_sponsor": "Mario Negri Institute for Pharmacological Research",
+   "conditions": [
+    "Amyotrophic Lateral Sclerosis"
+   ],
+   "condition_mesh_terms": [
+    "D000690"
+   ],
+   "condition_ancestors": [
+    "D013118",
+    "D002493",
+    "D009422",
+    "D016472",
+    "D019636",
+    "D057177",
+    "D009468",
+    "D057165",
+    "D008659",
+    "D009750"
+   ],
+   "medical_areas": [
+    "Nervous System Diseases",
+    "Nutritional and Metabolic Diseases"
+   ],
+   "interventions": [
+    "Acetyl-l-carnitine",
+    "Placebo"
+   ],
+   "sites": [
+    "fondazione-serena-onlus-centro-clinico-nemo-brescia-brescia-italy",
+    "azienda-socio-sanitaria-territoriale-papa-giovanni-xxiii-dipartimento-di-neurologia-bergamo-italy",
+    "istituto-auxologico-italiano-irccs-dipartimento-di-neurologia-milan-italy",
+    "azienda-ospedaliera-universitaria-federico-ii-di-napoli-naples-italy",
+    "azienda-ospedaliera-universitaria-luigi-vanvitelli-dipartimento-di-scienze-mediche-e-chirurgiche-avanzate-naples-italy",
+    "azienda-ospedaliero-universitaria-maggiore-della-carit-novara-italy",
+    "azienda-ospedale-universit-di-padova-unit-di-neurologia-clinica-padova-italy",
+    "a-s-p-palermo-villa-delle-ginestre-hospital-palermo-italy",
+    "fondazione-serena-onlus-centro-clinico-nemo-trento-pergine-valsugana-italy",
+    "azienda-ospedaliera-di-perugia-perugia-italy",
+    "azienda-ospedaliero-universitaria-pisana-dipartimento-di-medicina-clinica-e-sperimentale-pisa-italy",
+    "san-camillo-forlanini-hospital-center-for-neuromuscolar-and-neurological-rare-diseases-unit-of-neurology-and-neurophysiopathology-roma-italy",
+    "fondazione-serena-onlus-centro-clinico-nemo-ancona-torrette-italy",
+    "fondazione-serena-onlus-centro-clinico-nemo-milan-italy",
+    "aou-di-modena-nuovo-ospedale-civile-s-agostino-estense-di-modena-ospedale-di-baggiovara-modena-italy",
+    "fondazione-mondino-istituto-neurologico-nazionale-a-carattere-scientifico-irccs-pavia-italy",
+    "azienda-ospedaliero-universitaria-pisana-pisa-italy",
+    "azienda-ospedaliero-universitaria-policlinico-umberto-i-universit-di-roma-la-sapienza-roma-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT06747117",
+   "brief_title": "A Study of Patients With Lower Extremity Acute Limb Ischemia to Remove Thrombus With the Indigo\u2122 Aspiration System (STRIDE II)",
+   "overall_status": "RECRUITING",
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "lead_sponsor": "Penumbra Inc.",
+   "conditions": [
+    "Lower Extremity Acute Limb Ischemia",
+    "LE ALI"
+   ],
+   "interventions": [
+    "Indigo Aspiration System"
+   ],
+   "sites": [
+    "asst-degli-spedali-civili-di-brescia-brescia-italy",
+    "ospedale-policlinico-san-martino-genova-genoa-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT07448350",
+   "brief_title": "TENS for Restoring Somatotopic Sensory Feedback in Lower Limb Amputees and Improving Phantom Limb Perception",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "NA"
+   ],
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "max_age_years": 80.0,
+   "lead_sponsor": "Campus Bio-Medico University",
+   "conditions": [
+    "Lower Limb Amputation Above Knee",
+    "Lower Limb Amputation Below Knee"
+   ],
+   "interventions": [
+    "Transcutaneal Electrical Nerve Stimulation"
+   ],
+   "sites": [
+    "don-gnocchi-foundation-rome-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT07215585",
+   "brief_title": "AZD0486 1L Therapy for Elderly or Unfit Participants With LBCL",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "PHASE3"
+   ],
+   "age_groups": [
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 65.0,
+   "max_age_years": 130.0,
+   "lead_sponsor": "AstraZeneca",
+   "conditions": [
+    "Large B-cell Lymphoma"
+   ],
+   "interventions": [
+    "AZD0486",
+    "R-mini-CHOP"
+   ],
+   "sites": [
+    "research-site-bologna-italy",
+    "research-site-milan-italy",
+    "research-site-naples-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT06784440",
+   "brief_title": "Search for Noninvasive Markers of \"Graft Injury\" in Pediatric and Adult Patients With Congenital Heart Disease Undergoing Cardiac Transplantation",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "NA"
+   ],
+   "age_groups": [
+    "CHILD",
+    "ADULT"
+   ],
+   "max_age_years": 44.0,
+   "lead_sponsor": "IRCCS Azienda Ospedaliero-Universitaria di Bologna",
+   "conditions": [
+    "Congenital Heart Disease (CHD)",
+    "Heart Transplant Patients",
+    "Adult Congenital Heart Disease",
+    "Pediatric Congenital Heart Disease"
+   ],
+   "condition_mesh_terms": [
+    "D006330"
+   ],
+   "condition_ancestors": [
+    "D018376",
+    "D002318",
+    "D006331",
+    "D000013",
+    "D009358"
+   ],
+   "medical_areas": [
+    "Cardiovascular Diseases",
+    "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+   ],
+   "interventions": [
+    "Evaluation of circulating donor free DNA in the recipient's blood (Dd-cfDNA: donor-derived cell free DNA)"
+   ],
+   "sites": [
+    "irccs-azienda-ospedaliero-universitaria-di-bologna-bologna-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT06773533",
+   "brief_title": "Registry of Adjuvant Hormone-blockade Breast Cancer Patients Evaluated for Bone Mineral Metabolism",
+   "overall_status": "RECRUITING",
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "lead_sponsor": "IRCCS Azienda Ospedaliero-Universitaria di Bologna",
+   "conditions": [
+    "Breast Cancer"
+   ],
+   "condition_mesh_terms": [
+    "D001943"
+   ],
+   "condition_ancestors": [
+    "D009371",
+    "D009369",
+    "D001941",
+    "D012871",
+    "D017437"
+   ],
+   "medical_areas": [
+    "Neoplasms",
+    "Skin and Connective Tissue Diseases"
+   ],
+   "sites": [
+    "irccs-azienda-ospedaliero-universitaria-di-bologna-bologna-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT05294978",
+   "brief_title": "EyeConic: Qualification for Cone-Optogenetics",
+   "overall_status": "RECRUITING",
+   "age_groups": [
+    "CHILD",
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "lead_sponsor": "Institute of Molecular and Clinical Ophthalmology Basel",
+   "conditions": [
+    "Retinal Dystrophies"
+   ],
+   "condition_mesh_terms": [
+    "D058499",
+    "D000071700"
+   ],
+   "condition_ancestors": [
+    "D012162",
+    "D012164",
+    "D005128",
+    "D015785",
+    "D030342",
+    "D009358"
+   ],
+   "medical_areas": [
+    "Congenital, Hereditary, and Neonatal Diseases and Abnormalities",
+    "Eye Diseases"
+   ],
+   "interventions": [
+    "Optical coherence tomography (OCT)"
+   ],
+   "sites": [
+    "oculista-ospedale-parma-parma-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT06718517",
+   "brief_title": "Impact of a TDM-guided ECPA Program for Optimizing Pharmacodynamic Target Attainment of Continuous Infusion Beta-lactam-based Regimen",
+   "overall_status": "RECRUITING",
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "lead_sponsor": "IRCCS Azienda Ospedaliero-Universitaria di Bologna",
+   "conditions": [
+    "Liver Transplant Infection"
+   ],
+   "sites": [
+    "irccs-azienda-ospedaliero-universitaria-di-bologna-bologna-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT04256317",
+   "brief_title": "A Multi-phase Study of ASTX030 (Azacitidine and Cedazuridine) in Myeloid Neoplasm Alone or in Combination With Venetoclax in AML (AZTOUND Study)",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "PHASE2",
+    "PHASE3"
+   ],
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "lead_sponsor": "Taiho Oncology, Inc.",
+   "conditions": [
+    "Myelodysplastic Syndromes",
+    "Acute Myeloid Leukemia",
+    "Myelodysplastic Syndrome/Neoplasm",
+    "Chronic Myelomonocytic Leukemia"
+   ],
+   "condition_mesh_terms": [
+    "D009190",
+    "D015470",
+    "D000754",
+    "D015477",
+    "D006402",
+    "D007938"
+   ],
+   "condition_ancestors": [
+    "D001855",
+    "D006425",
+    "D007951",
+    "D009370",
+    "D009369",
+    "D000753",
+    "D000740",
+    "D054437",
+    "D002908",
+    "D020969",
+    "D010335",
+    "D013568"
+   ],
+   "medical_areas": [
+    "Hemic and Lymphatic Diseases",
+    "Neoplasms",
+    "Pathological Conditions, Signs and Symptoms"
+   ],
+   "interventions": [
+    "Azacitidine",
+    "ASTX030 (cedazuridine + azacitidine)",
+    "Cedazuridine",
+    "Venetoclax"
+   ],
+   "sites": [
+    "ospedale-santa-maria-delle-croci-di-ravenna-ravenna-italy",
+    "azienda-ospedaliero-universitaria-careggi-florence-italy",
+    "azienda-ospedaliera-ordine-mauriziano-di-torino-torino-italy",
+    "azienda-ospedaliero-universitaria-di-bologna-policlinico-sant-orsola-malpighi-bologna-italy",
+    "fondazione-irccs-ca-granda-ospedale-maggiore-policlinico-milan-italy",
+    "azienda-ospedaliero-universitaria-maggiore-della-carit-di-novara-novara-italy",
+    "fondazione-ptv-policlinico-tor-vergata-roma-italy",
+    "umberto-i-policlinico-di-roma-roma-italy",
+    "azienda-ospedaliero-universitaria-citta-della-salute-e-della-scienza-di-torino-torino-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT06529913",
+   "brief_title": "Environmental Exposure to Heavy Metals, Nanoparticles, and Emergent Contaminants and Risk of Allergic Diseases",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "NA"
+   ],
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "lead_sponsor": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+   "conditions": [
+    "Allergic Contact Dermatitis",
+    "Metal Allergy",
+    "Food Allergy",
+    "Nickel Sensitivity",
+    "Nickel; Eczema",
+    "Aluminum Allergy",
+    "Chromium; Eczema",
+    "Functional Gastrointestinal Disorders",
+    "Respiratory Injury",
+    "Pollution; Exposure",
+    "Pollution Related Respiratory Disorder",
+    "Environmental Exposure",
+    "Environment Related Disease",
+    "Environmental Illness",
+    "Oxidative Stress",
+    "Risk Reduction"
+   ],
+   "condition_mesh_terms": [
+    "D017449",
+    "D005512",
+    "D004485",
+    "D005767",
+    "D018876",
+    "D040242"
+   ],
+   "condition_ancestors": [
+    "D003877",
+    "D003872",
+    "D012871",
+    "D017437",
+    "D017443",
+    "D006968",
+    "D006967",
+    "D007154",
+    "D006969",
+    "D004066",
+    "D007280",
+    "D001519"
+   ],
+   "medical_areas": [
+    "Digestive System Diseases",
+    "Immune System Diseases",
+    "Skin and Connective Tissue Diseases"
+   ],
+   "interventions": [
+    "Collection of environmental, biological, and clinical data"
+   ],
+   "sites": [
+    "universit-di-bologna-bologna-italy",
+    "fondazione-policlinico-universitario-a-gemelli-irccs-roma-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT05002543",
+   "brief_title": "CORCYM Mitral, Aortic aNd Tricuspid Post-maRket Study in a reAl-world Setting",
+   "overall_status": "RECRUITING",
+   "age_groups": [
+    "CHILD",
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "lead_sponsor": "Corcym S.r.l",
+   "conditions": [
+    "Cardiac Valve Disease"
+   ],
+   "condition_mesh_terms": [
+    "D006349"
+   ],
+   "condition_ancestors": [
+    "D006331",
+    "D002318"
+   ],
+   "medical_areas": [
+    "Cardiovascular Diseases"
+   ],
+   "sites": [
+    "ospedale-riuniti-ancona-ancona-italy",
+    "policlinico-s-orsola-malpighi-bologna-italy",
+    "fondazione-poliambulanza-istituto-ospedaliero-brescia-italy",
+    "ospedale-citt-di-lecce-lecce-italy",
+    "ospedale-del-cuore-g-pasquinucci-massa-italy",
+    "irccs-policlinico-san-donato-milan-italy",
+    "azienda-ospedaliera-dei-colli-ospedale-monaldi-naples-italy",
+    "policlinico-paolo-giaccone-palermo-italy",
+    "a-o-u-citta-della-salute-e-della-scienza-di-torino-ospedale-molinette-torino-italy",
+    "ospedale-c-foncello-di-treviso-treviso-italy",
+    "az-ospedaliero-universitaria-ospedali-riuniti-di-trieste-trieste-italy",
+    "ospedale-san-bortolo-vicenza-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT07812740",
+   "brief_title": "Italian Trigeminal Autonomic Cephalalgias Assessment Study",
+   "overall_status": "RECRUITING",
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "lead_sponsor": "Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta",
+   "conditions": [
+    "Trigeminal Autonomic Cephalalgias",
+    "Cluster Headache",
+    "Paroxysmal Hemicrania",
+    "SUNCT",
+    "Hemicrania Continua",
+    "Short Lasting Unilateral Neuralgiform Headache Attacks"
+   ],
+   "condition_mesh_terms": [
+    "D051303",
+    "D003027",
+    "D051302"
+   ],
+   "condition_ancestors": [
+    "D051270",
+    "D020773",
+    "D001927",
+    "D002493",
+    "D009422"
+   ],
+   "medical_areas": [
+    "Nervous System Diseases"
+   ],
+   "sites": [
+    "fondazione-irccs-istituto-neurologico-carlo-besta-milan-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT07935135",
+   "brief_title": "Study of CMP-002 in Participants With SYNGAP1-Related Disorder",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "age_groups": [
+    "CHILD",
+    "ADULT"
+   ],
+   "min_age_years": 2.0,
+   "max_age_years": 18.0,
+   "lead_sponsor": "CAMP4 Therapeutics Corporation",
+   "conditions": [
+    "Nervous System Disease"
+   ],
+   "condition_mesh_terms": [
+    "D009422"
+   ],
+   "medical_areas": [
+    "Nervous System Diseases"
+   ],
+   "interventions": [
+    "CMP-002",
+    "Sham-prick"
+   ],
+   "sites": [
+    "azienda-ospedaliera-universitaria-meyer-irccs-florence-italy",
+    "ospedale-pediatrico-bambino-gesu-rome-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT07325864",
+   "brief_title": "Molecular Phenotyping of Primitive Lung Cancer and Metastatic Site",
+   "overall_status": "RECRUITING",
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "lead_sponsor": "European Institute of Oncology",
+   "conditions": [
+    "NSCLC",
+    "Lung Cancer (Diagnosis)"
+   ],
+   "condition_mesh_terms": [
+    "D008175",
+    "D004194",
+    "D002289"
+   ],
+   "condition_ancestors": [
+    "D012142",
+    "D013899",
+    "D009371",
+    "D009369",
+    "D008171",
+    "D012140",
+    "D010335",
+    "D013568",
+    "D002283",
+    "D001984"
+   ],
+   "medical_areas": [
+    "Neoplasms",
+    "Pathological Conditions, Signs and Symptoms",
+    "Respiratory Tract Diseases"
+   ],
+   "sites": [
+    "istituto-europeo-di-oncologia-milan-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT06823193",
+   "brief_title": "The Impact of Self-processing on Mental Time Travel",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "NA"
+   ],
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 40.0,
+   "max_age_years": 80.0,
+   "lead_sponsor": "Istituti Clinici Scientifici Maugeri SpA",
+   "conditions": [
+    "Brain Injuries, Focal"
+   ],
+   "condition_mesh_terms": [
+    "D001930"
+   ],
+   "condition_ancestors": [
+    "D001927",
+    "D002493",
+    "D009422",
+    "D006259",
+    "D020196",
+    "D014947"
+   ],
+   "medical_areas": [
+    "Nervous System Diseases",
+    "Wounds and Injuries"
+   ],
+   "interventions": [
+    "Mental Time Travel task",
+    "Age Estimation control task",
+    "Lifeline task"
+   ],
+   "sites": [
+    "istituti-clinici-scientifici-maugeri-castel-goffredo-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT06162221",
+   "brief_title": "Study of RAS(ON) Inhibitors in Patients With Advanced RAS-mutated NSCLC",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "PHASE1",
+    "PHASE2"
+   ],
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "lead_sponsor": "Revolution Medicines, Inc.",
+   "conditions": [
+    "Non-Small Cell Lung Cancer, NSCLC",
+    "KRAS, NRAS, HRAS-mutated NSCLC",
+    "KRAS G12C-mutated Solid Tumors, Lung Cancer",
+    "Lung Cancer Stage IV, Advanced Solid Tumor, Cancer",
+    "RAS G12D-mutated NSCLC"
+   ],
+   "condition_mesh_terms": [
+    "D002289",
+    "D008175",
+    "D009369"
+   ],
+   "condition_ancestors": [
+    "D002283",
+    "D001984",
+    "D012142",
+    "D013899",
+    "D009371",
+    "D008171",
+    "D012140"
+   ],
+   "medical_areas": [
+    "Neoplasms",
+    "Respiratory Tract Diseases"
+   ],
+   "interventions": [
+    "RMC-6291",
+    "RMC-6236",
+    "Pembrolizumab",
+    "Cisplatin",
+    "Carboplatin",
+    "Pemetrexed",
+    "RMC-9805"
+   ],
+   "sites": [
+    "istituto-romagnolo-per-lo-studio-dei-tumori-dino-amadori-irst-s-r-l-meldola-italy",
+    "fondazione-irccs-istituto-nazionale-dei-tumori-milan-italy",
+    "instituto-europeo-di-oncologia-milan-italy",
+    "asst-grande-ospedale-metropolitano-niguarda-milan-italy",
+    "a-o-u-san-luigi-gonzaga-orbassano-scdu-oncologia-medica-orbassano-italy",
+    "ospedale-santa-maria-delle-croci-ravenna-italy",
+    "irccs-instituto-nazionale-tumori-ragina-elena-rome-italy",
+    "fondazione-policlinico-universitario-a-gemelli-rome-rome-italy"
+   ]
+  },
+  {
+   "nct_id": "NCT07689214",
+   "brief_title": "Normast3 for Adults With Diabetic Polyneuropathy",
+   "overall_status": "RECRUITING",
+   "phases": [
+    "NA"
+   ],
+   "age_groups": [
+    "ADULT",
+    "OLDER_ADULT"
+   ],
+   "min_age_years": 18.0,
+   "max_age_years": 80.0,
+   "lead_sponsor": "University of Roma La Sapienza",
+   "conditions": [
+    "Diabete Type 2"
+   ],
+   "condition_mesh_terms": [
+    "D003924",
+    "D009437",
+    "D003929"
+   ],
+   "condition_ancestors": [
+    "D003920",
+    "D044882",
+    "D008659",
+    "D009750",
+    "D004700",
+    "D010523",
+    "D009468",
+    "D009422",
+    "D010146",
+    "D009461",
+    "D012816",
+    "D013568",
+    "D048909"
+   ],
+   "medical_areas": [
+    "Endocrine System Diseases",
+    "Nervous System Diseases",
+    "Nutritional and Metabolic Diseases",
+    "Pathological Conditions, Signs and Symptoms"
+   ],
+   "interventions": [
+    "Normast\u00ae 3 - a food for special medical purposes (FSMP) containing co-micronized palmitoylethanolamide (PEA) with rutin and hydroxytyrosol. It is designed to support the management of diabetic polyneu",
+    "Placebo"
+   ],
+   "sites": [
+    "department-of-human-neuroscience-rome-italy"
+   ]
+  }
+ ],
+ "sponsors": [
+  {
+   "sponsor_name": "Novartis Pharmaceuticals",
+   "sponsor_class": "INDUSTRY"
+  },
+  {
+   "sponsor_name": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+   "sponsor_class": "OTHER"
+  },
+  {
+   "sponsor_name": "GlaxoSmithKline",
+   "sponsor_class": "INDUSTRY"
+  },
+  {
+   "sponsor_name": "Mario Negri Institute for Pharmacological Research",
+   "sponsor_class": "OTHER"
+  },
+  {
+   "sponsor_name": "Penumbra Inc.",
+   "sponsor_class": "INDUSTRY"
+  },
+  {
+   "sponsor_name": "Campus Bio-Medico University",
+   "sponsor_class": "OTHER"
+  },
+  {
+   "sponsor_name": "AstraZeneca",
+   "sponsor_class": "INDUSTRY"
+  },
+  {
+   "sponsor_name": "IRCCS Azienda Ospedaliero-Universitaria di Bologna",
+   "sponsor_class": "OTHER"
+  },
+  {
+   "sponsor_name": "Institute of Molecular and Clinical Ophthalmology Basel",
+   "sponsor_class": "OTHER"
+  },
+  {
+   "sponsor_name": "Taiho Oncology, Inc.",
+   "sponsor_class": "INDUSTRY"
+  },
+  {
+   "sponsor_name": "Corcym S.r.l",
+   "sponsor_class": "INDUSTRY"
+  },
+  {
+   "sponsor_name": "Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta",
+   "sponsor_class": "OTHER"
+  },
+  {
+   "sponsor_name": "CAMP4 Therapeutics Corporation",
+   "sponsor_class": "INDUSTRY"
+  },
+  {
+   "sponsor_name": "European Institute of Oncology",
+   "sponsor_class": "OTHER"
+  },
+  {
+   "sponsor_name": "Istituti Clinici Scientifici Maugeri SpA",
+   "sponsor_class": "OTHER"
+  },
+  {
+   "sponsor_name": "Revolution Medicines, Inc.",
+   "sponsor_class": "INDUSTRY"
+  },
+  {
+   "sponsor_name": "University of Roma La Sapienza",
+   "sponsor_class": "OTHER"
+  }
+ ],
+ "condition_list": [
+  {
+   "condition_name": "Advanced HR+/HER2- Breast Cancer"
+  },
+  {
+   "condition_name": "Advanced CCNE1-amplified Solid Tumors"
+  },
+  {
+   "condition_name": "Extensive-stage Small Cell Lung Cancer"
+  },
+  {
+   "condition_name": "Functional Gastrointestinal Disorders"
+  },
+  {
+   "condition_name": "Gastroesophageal Reflux"
+  },
+  {
+   "condition_name": "Constipation - Functional"
+  },
+  {
+   "condition_name": "Diarrhea"
+  },
+  {
+   "condition_name": "Dyschezia"
+  },
+  {
+   "condition_name": "Colic, Infantile"
+  },
+  {
+   "condition_name": "Vomiting; Cyclical"
+  },
+  {
+   "condition_name": "Systemic Lupus Erythematosus"
+  },
+  {
+   "condition_name": "Amyotrophic Lateral Sclerosis"
+  },
+  {
+   "condition_name": "Lower Extremity Acute Limb Ischemia"
+  },
+  {
+   "condition_name": "LE ALI"
+  },
+  {
+   "condition_name": "Lower Limb Amputation Above Knee"
+  },
+  {
+   "condition_name": "Lower Limb Amputation Below Knee"
+  },
+  {
+   "condition_name": "Large B-cell Lymphoma"
+  },
+  {
+   "condition_name": "Congenital Heart Disease (CHD)"
+  },
+  {
+   "condition_name": "Heart Transplant Patients"
+  },
+  {
+   "condition_name": "Adult Congenital Heart Disease"
+  },
+  {
+   "condition_name": "Pediatric Congenital Heart Disease"
+  },
+  {
+   "condition_name": "Breast Cancer"
+  },
+  {
+   "condition_name": "Retinal Dystrophies"
+  },
+  {
+   "condition_name": "Liver Transplant Infection"
+  },
+  {
+   "condition_name": "Myelodysplastic Syndromes"
+  },
+  {
+   "condition_name": "Acute Myeloid Leukemia"
+  },
+  {
+   "condition_name": "Myelodysplastic Syndrome/Neoplasm"
+  },
+  {
+   "condition_name": "Chronic Myelomonocytic Leukemia"
+  },
+  {
+   "condition_name": "Allergic Contact Dermatitis"
+  },
+  {
+   "condition_name": "Metal Allergy"
+  },
+  {
+   "condition_name": "Food Allergy"
+  },
+  {
+   "condition_name": "Nickel Sensitivity"
+  },
+  {
+   "condition_name": "Nickel; Eczema"
+  },
+  {
+   "condition_name": "Aluminum Allergy"
+  },
+  {
+   "condition_name": "Chromium; Eczema"
+  },
+  {
+   "condition_name": "Respiratory Injury"
+  },
+  {
+   "condition_name": "Pollution; Exposure"
+  },
+  {
+   "condition_name": "Pollution Related Respiratory Disorder"
+  },
+  {
+   "condition_name": "Environmental Exposure"
+  },
+  {
+   "condition_name": "Environment Related Disease"
+  },
+  {
+   "condition_name": "Environmental Illness"
+  },
+  {
+   "condition_name": "Oxidative Stress"
+  },
+  {
+   "condition_name": "Risk Reduction"
+  },
+  {
+   "condition_name": "Cardiac Valve Disease"
+  },
+  {
+   "condition_name": "Trigeminal Autonomic Cephalalgias"
+  },
+  {
+   "condition_name": "Cluster Headache"
+  },
+  {
+   "condition_name": "Paroxysmal Hemicrania"
+  },
+  {
+   "condition_name": "SUNCT"
+  },
+  {
+   "condition_name": "Hemicrania Continua"
+  },
+  {
+   "condition_name": "Short Lasting Unilateral Neuralgiform Headache Attacks"
+  },
+  {
+   "condition_name": "Nervous System Disease"
+  },
+  {
+   "condition_name": "NSCLC"
+  },
+  {
+   "condition_name": "Lung Cancer (Diagnosis)"
+  },
+  {
+   "condition_name": "Brain Injuries, Focal"
+  },
+  {
+   "condition_name": "Non-Small Cell Lung Cancer, NSCLC"
+  },
+  {
+   "condition_name": "KRAS, NRAS, HRAS-mutated NSCLC"
+  },
+  {
+   "condition_name": "KRAS G12C-mutated Solid Tumors, Lung Cancer"
+  },
+  {
+   "condition_name": "Lung Cancer Stage IV, Advanced Solid Tumor, Cancer"
+  },
+  {
+   "condition_name": "RAS G12D-mutated NSCLC"
+  },
+  {
+   "condition_name": "Diabete Type 2"
+  }
+ ],
+ "mesh_term_list": [
+  {
+   "mesh_id": "D055752",
+   "term": "Small Cell Lung Carcinoma"
+  },
+  {
+   "mesh_id": "D001943",
+   "term": "Breast Neoplasms"
+  },
+  {
+   "mesh_id": "D002283",
+   "term": "Carcinoma, Bronchogenic"
+  },
+  {
+   "mesh_id": "D001984",
+   "term": "Bronchial Neoplasms"
+  },
+  {
+   "mesh_id": "D008175",
+   "term": "Lung Neoplasms"
+  },
+  {
+   "mesh_id": "D012142",
+   "term": "Respiratory Tract Neoplasms"
+  },
+  {
+   "mesh_id": "D013899",
+   "term": "Thoracic Neoplasms"
+  },
+  {
+   "mesh_id": "D009371",
+   "term": "Neoplasms by Site"
+  },
+  {
+   "mesh_id": "D009369",
+   "term": "Neoplasms"
+  },
+  {
+   "mesh_id": "D008171",
+   "term": "Lung Diseases"
+  },
+  {
+   "mesh_id": "D012140",
+   "term": "Respiratory Tract Diseases"
+  },
+  {
+   "mesh_id": "D001941",
+   "term": "Breast Diseases"
+  },
+  {
+   "mesh_id": "D012871",
+   "term": "Skin Diseases"
+  },
+  {
+   "mesh_id": "D017437",
+   "term": "Skin and Connective Tissue Diseases"
+  },
+  {
+   "mesh_id": "D005767",
+   "term": "Gastrointestinal Diseases"
+  },
+  {
+   "mesh_id": "D005764",
+   "term": "Gastroesophageal Reflux"
+  },
+  {
+   "mesh_id": "D003967",
+   "term": "Diarrhea"
+  },
+  {
+   "mesh_id": "D003248",
+   "term": "Constipation"
+  },
+  {
+   "mesh_id": "D003085",
+   "term": "Colic"
+  },
+  {
+   "mesh_id": "C536228",
+   "term": "Familial cyclic vomiting syndrome"
+  },
+  {
+   "mesh_id": "D004066",
+   "term": "Digestive System Diseases"
+  },
+  {
+   "mesh_id": "D015154",
+   "term": "Esophageal Motility Disorders"
+  },
+  {
+   "mesh_id": "D003680",
+   "term": "Deglutition Disorders"
+  },
+  {
+   "mesh_id": "D004935",
+   "term": "Esophageal Diseases"
+  },
+  {
+   "mesh_id": "D012817",
+   "term": "Signs and Symptoms, Digestive"
+  },
+  {
+   "mesh_id": "D012816",
+   "term": "Signs and Symptoms"
+  },
+  {
+   "mesh_id": "D013568",
+   "term": "Pathological Conditions, Signs and Symptoms"
+  },
+  {
+   "mesh_id": "D007232",
+   "term": "Infant, Newborn, Diseases"
+  },
+  {
+   "mesh_id": "D009358",
+   "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+  },
+  {
+   "mesh_id": "D008180",
+   "term": "Lupus Erythematosus, Systemic"
+  },
+  {
+   "mesh_id": "D001172",
+   "term": "Arthritis, Rheumatoid"
+  },
+  {
+   "mesh_id": "D009220",
+   "term": "Myositis"
+  },
+  {
+   "mesh_id": "D012859",
+   "term": "Sjogren's Syndrome"
+  },
+  {
+   "mesh_id": "D003240",
+   "term": "Connective Tissue Diseases"
+  },
+  {
+   "mesh_id": "D001327",
+   "term": "Autoimmune Diseases"
+  },
+  {
+   "mesh_id": "D007154",
+   "term": "Immune System Diseases"
+  },
+  {
+   "mesh_id": "D001168",
+   "term": "Arthritis"
+  },
+  {
+   "mesh_id": "D007592",
+   "term": "Joint Diseases"
+  },
+  {
+   "mesh_id": "D009140",
+   "term": "Musculoskeletal Diseases"
+  },
+  {
+   "mesh_id": "D012216",
+   "term": "Rheumatic Diseases"
+  },
+  {
+   "mesh_id": "D009135",
+   "term": "Muscular Diseases"
+  },
+  {
+   "mesh_id": "D009468",
+   "term": "Neuromuscular Diseases"
+  },
+  {
+   "mesh_id": "D009422",
+   "term": "Nervous System Diseases"
+  },
+  {
+   "mesh_id": "D014987",
+   "term": "Xerostomia"
+  },
+  {
+   "mesh_id": "D012466",
+   "term": "Salivary Gland Diseases"
+  },
+  {
+   "mesh_id": "D009059",
+   "term": "Mouth Diseases"
+  },
+  {
+   "mesh_id": "D009057",
+   "term": "Stomatognathic Diseases"
+  },
+  {
+   "mesh_id": "D015352",
+   "term": "Dry Eye Syndromes"
+  },
+  {
+   "mesh_id": "D007766",
+   "term": "Lacrimal Apparatus Diseases"
+  },
+  {
+   "mesh_id": "D005128",
+   "term": "Eye Diseases"
+  },
+  {
+   "mesh_id": "D000690",
+   "term": "Amyotrophic Lateral Sclerosis"
+  },
+  {
+   "mesh_id": "D013118",
+   "term": "Spinal Cord Diseases"
+  },
+  {
+   "mesh_id": "D002493",
+   "term": "Central Nervous System Diseases"
+  },
+  {
+   "mesh_id": "D016472",
+   "term": "Motor Neuron Disease"
+  },
+  {
+   "mesh_id": "D019636",
+   "term": "Neurodegenerative Diseases"
+  },
+  {
+   "mesh_id": "D057177",
+   "term": "TDP-43 Proteinopathies"
+  },
+  {
+   "mesh_id": "D057165",
+   "term": "Proteostasis Deficiencies"
+  },
+  {
+   "mesh_id": "D008659",
+   "term": "Metabolic Diseases"
+  },
+  {
+   "mesh_id": "D009750",
+   "term": "Nutritional and Metabolic Diseases"
+  },
+  {
+   "mesh_id": "D006330",
+   "term": "Heart Defects, Congenital"
+  },
+  {
+   "mesh_id": "D018376",
+   "term": "Cardiovascular Abnormalities"
+  },
+  {
+   "mesh_id": "D002318",
+   "term": "Cardiovascular Diseases"
+  },
+  {
+   "mesh_id": "D006331",
+   "term": "Heart Diseases"
+  },
+  {
+   "mesh_id": "D000013",
+   "term": "Congenital Abnormalities"
+  },
+  {
+   "mesh_id": "D058499",
+   "term": "Retinal Dystrophies"
+  },
+  {
+   "mesh_id": "D000071700",
+   "term": "Cone-Rod Dystrophies"
+  },
+  {
+   "mesh_id": "D012162",
+   "term": "Retinal Degeneration"
+  },
+  {
+   "mesh_id": "D012164",
+   "term": "Retinal Diseases"
+  },
+  {
+   "mesh_id": "D015785",
+   "term": "Eye Diseases, Hereditary"
+  },
+  {
+   "mesh_id": "D030342",
+   "term": "Genetic Diseases, Inborn"
+  },
+  {
+   "mesh_id": "D009190",
+   "term": "Myelodysplastic Syndromes"
+  },
+  {
+   "mesh_id": "D015470",
+   "term": "Leukemia, Myeloid, Acute"
+  },
+  {
+   "mesh_id": "D000754",
+   "term": "Anemia, Refractory, with Excess of Blasts"
+  },
+  {
+   "mesh_id": "D015477",
+   "term": "Leukemia, Myelomonocytic, Chronic"
+  },
+  {
+   "mesh_id": "D006402",
+   "term": "Hematologic Diseases"
+  },
+  {
+   "mesh_id": "D007938",
+   "term": "Leukemia"
+  },
+  {
+   "mesh_id": "D001855",
+   "term": "Bone Marrow Diseases"
+  },
+  {
+   "mesh_id": "D006425",
+   "term": "Hemic and Lymphatic Diseases"
+  },
+  {
+   "mesh_id": "D007951",
+   "term": "Leukemia, Myeloid"
+  },
+  {
+   "mesh_id": "D009370",
+   "term": "Neoplasms by Histologic Type"
+  },
+  {
+   "mesh_id": "D000753",
+   "term": "Anemia, Refractory"
+  },
+  {
+   "mesh_id": "D000740",
+   "term": "Anemia"
+  },
+  {
+   "mesh_id": "D054437",
+   "term": "Myelodysplastic-Myeloproliferative Diseases"
+  },
+  {
+   "mesh_id": "D002908",
+   "term": "Chronic Disease"
+  },
+  {
+   "mesh_id": "D020969",
+   "term": "Disease Attributes"
+  },
+  {
+   "mesh_id": "D010335",
+   "term": "Pathologic Processes"
+  },
+  {
+   "mesh_id": "D017449",
+   "term": "Dermatitis, Allergic Contact"
+  },
+  {
+   "mesh_id": "D005512",
+   "term": "Food Hypersensitivity"
+  },
+  {
+   "mesh_id": "D004485",
+   "term": "Eczema"
+  },
+  {
+   "mesh_id": "D018876",
+   "term": "Environmental Illness"
+  },
+  {
+   "mesh_id": "D040242",
+   "term": "Risk Reduction Behavior"
+  },
+  {
+   "mesh_id": "D003877",
+   "term": "Dermatitis, Contact"
+  },
+  {
+   "mesh_id": "D003872",
+   "term": "Dermatitis"
+  },
+  {
+   "mesh_id": "D017443",
+   "term": "Skin Diseases, Eczematous"
+  },
+  {
+   "mesh_id": "D006968",
+   "term": "Hypersensitivity, Delayed"
+  },
+  {
+   "mesh_id": "D006967",
+   "term": "Hypersensitivity"
+  },
+  {
+   "mesh_id": "D006969",
+   "term": "Hypersensitivity, Immediate"
+  },
+  {
+   "mesh_id": "D007280",
+   "term": "Disorders of Environmental Origin"
+  },
+  {
+   "mesh_id": "D001519",
+   "term": "Behavior"
+  },
+  {
+   "mesh_id": "D006349",
+   "term": "Heart Valve Diseases"
+  },
+  {
+   "mesh_id": "D051303",
+   "term": "Trigeminal Autonomic Cephalalgias"
+  },
+  {
+   "mesh_id": "D003027",
+   "term": "Cluster Headache"
+  },
+  {
+   "mesh_id": "D051302",
+   "term": "Paroxysmal Hemicrania"
+  },
+  {
+   "mesh_id": "D051270",
+   "term": "Headache Disorders, Primary"
+  },
+  {
+   "mesh_id": "D020773",
+   "term": "Headache Disorders"
+  },
+  {
+   "mesh_id": "D001927",
+   "term": "Brain Diseases"
+  },
+  {
+   "mesh_id": "D004194",
+   "term": "Disease"
+  },
+  {
+   "mesh_id": "D002289",
+   "term": "Carcinoma, Non-Small-Cell Lung"
+  },
+  {
+   "mesh_id": "D001930",
+   "term": "Brain Injuries"
+  },
+  {
+   "mesh_id": "D006259",
+   "term": "Craniocerebral Trauma"
+  },
+  {
+   "mesh_id": "D020196",
+   "term": "Trauma, Nervous System"
+  },
+  {
+   "mesh_id": "D014947",
+   "term": "Wounds and Injuries"
+  },
+  {
+   "mesh_id": "D003924",
+   "term": "Diabetes Mellitus, Type 2"
+  },
+  {
+   "mesh_id": "D009437",
+   "term": "Neuralgia"
+  },
+  {
+   "mesh_id": "D003929",
+   "term": "Diabetic Neuropathies"
+  },
+  {
+   "mesh_id": "D003920",
+   "term": "Diabetes Mellitus"
+  },
+  {
+   "mesh_id": "D044882",
+   "term": "Glucose Metabolism Disorders"
+  },
+  {
+   "mesh_id": "D004700",
+   "term": "Endocrine System Diseases"
+  },
+  {
+   "mesh_id": "D010523",
+   "term": "Peripheral Nervous System Diseases"
+  },
+  {
+   "mesh_id": "D010146",
+   "term": "Pain"
+  },
+  {
+   "mesh_id": "D009461",
+   "term": "Neurologic Manifestations"
+  },
+  {
+   "mesh_id": "D048909",
+   "term": "Diabetes Complications"
+  }
+ ],
+ "area_list": [
+  {
+   "area_name": "Neoplasms"
+  },
+  {
+   "area_name": "Respiratory Tract Diseases"
+  },
+  {
+   "area_name": "Skin and Connective Tissue Diseases"
+  },
+  {
+   "area_name": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+  },
+  {
+   "area_name": "Digestive System Diseases"
+  },
+  {
+   "area_name": "Pathological Conditions, Signs and Symptoms"
+  },
+  {
+   "area_name": "Eye Diseases"
+  },
+  {
+   "area_name": "Immune System Diseases"
+  },
+  {
+   "area_name": "Musculoskeletal Diseases"
+  },
+  {
+   "area_name": "Nervous System Diseases"
+  },
+  {
+   "area_name": "Nutritional and Metabolic Diseases"
+  },
+  {
+   "area_name": "Cardiovascular Diseases"
+  },
+  {
+   "area_name": "Hemic and Lymphatic Diseases"
+  },
+  {
+   "area_name": "Wounds and Injuries"
+  },
+  {
+   "area_name": "Endocrine System Diseases"
+  }
+ ],
+ "intervention_list": [
+  {
+   "intervention_name": "ECI830",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "ribociclib",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "fulvestrant",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Questionnaire, clinical examination",
+   "intervention_type": "OTHER"
+  },
+  {
+   "intervention_name": "GSK5926371",
+   "intervention_type": "BIOLOGICAL"
+  },
+  {
+   "intervention_name": "Acetyl-l-carnitine",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Placebo",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Indigo Aspiration System",
+   "intervention_type": "DEVICE"
+  },
+  {
+   "intervention_name": "Transcutaneal Electrical Nerve Stimulation",
+   "intervention_type": "OTHER"
+  },
+  {
+   "intervention_name": "AZD0486",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "R-mini-CHOP",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Evaluation of circulating donor free DNA in the recipient's blood (Dd-cfDNA: donor-derived cell free DNA)",
+   "intervention_type": "GENETIC"
+  },
+  {
+   "intervention_name": "Optical coherence tomography (OCT)",
+   "intervention_type": "DIAGNOSTIC_TEST"
+  },
+  {
+   "intervention_name": "Azacitidine",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "ASTX030 (cedazuridine + azacitidine)",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Cedazuridine",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Venetoclax",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Collection of environmental, biological, and clinical data",
+   "intervention_type": "DIAGNOSTIC_TEST"
+  },
+  {
+   "intervention_name": "CMP-002",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Sham-prick",
+   "intervention_type": "OTHER"
+  },
+  {
+   "intervention_name": "Mental Time Travel task",
+   "intervention_type": "BEHAVIORAL"
+  },
+  {
+   "intervention_name": "Age Estimation control task",
+   "intervention_type": "BEHAVIORAL"
+  },
+  {
+   "intervention_name": "Lifeline task",
+   "intervention_type": "BEHAVIORAL"
+  },
+  {
+   "intervention_name": "RMC-6291",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "RMC-6236",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Pembrolizumab",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Cisplatin",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Carboplatin",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Pemetrexed",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "RMC-9805",
+   "intervention_type": "DRUG"
+  },
+  {
+   "intervention_name": "Normast\u00ae 3 - a food for special medical purposes (FSMP) containing co-micronized palmitoylethanolamide (PEA) with rutin and hydroxytyrosol. It is designed to support the management of diabetic polyneu",
+   "intervention_type": "DIETARY_SUPPLEMENT"
+  }
+ ],
+ "site_list": [
+  {
+   "site_id": "novartis-investigative-site-milan-italy",
+   "facility": "Novartis Investigative Site",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "novartis-investigative-site-modena-italy",
+   "facility": "Novartis Investigative Site",
+   "city": "Modena",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-policlinico-gemelli-irccs-roma-italy",
+   "facility": "Fondazione Policlinico Gemelli IRCCS",
+   "city": "Roma",
+   "country": "Italy"
+  },
+  {
+   "site_id": "gsk-investigational-site-cona-italy",
+   "facility": "GSK Investigational Site",
+   "city": "Cona",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-serena-onlus-centro-clinico-nemo-brescia-brescia-italy",
+   "facility": "Fondazione Serena ONLUS Centro Clinico NEMO Brescia",
+   "city": "Brescia",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-socio-sanitaria-territoriale-papa-giovanni-xxiii-dipartimento-di-neurologia-bergamo-italy",
+   "facility": "Azienda Socio Sanitaria Territoriale Papa Giovanni XXIII, Dipartimento di Neurologia",
+   "city": "Bergamo",
+   "country": "Italy"
+  },
+  {
+   "site_id": "istituto-auxologico-italiano-irccs-dipartimento-di-neurologia-milan-italy",
+   "facility": "Istituto Auxologico Italiano, IRCCS Dipartimento di Neurologia",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliera-universitaria-federico-ii-di-napoli-naples-italy",
+   "facility": "Azienda Ospedaliera Universitaria Federico II Di Napoli",
+   "city": "Naples",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliera-universitaria-luigi-vanvitelli-dipartimento-di-scienze-mediche-e-chirurgiche-avanzate-naples-italy",
+   "facility": "Azienda Ospedaliera Universitaria \"Luigi Vanvitelli\", Dipartimento di Scienze mediche e chirurgiche avanzate",
+   "city": "Naples",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliero-universitaria-maggiore-della-carit-novara-italy",
+   "facility": "Azienda Ospedaliero-Universitaria Maggiore della Carit\u00e0",
+   "city": "Novara",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedale-universit-di-padova-unit-di-neurologia-clinica-padova-italy",
+   "facility": "Azienda Ospedale-Universit\u00e0 di Padova, Unit\u00e0 di Neurologia Clinica",
+   "city": "Padova",
+   "country": "Italy"
+  },
+  {
+   "site_id": "a-s-p-palermo-villa-delle-ginestre-hospital-palermo-italy",
+   "facility": "A.S.P. Palermo, Villa delle Ginestre Hospital",
+   "city": "Palermo",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-serena-onlus-centro-clinico-nemo-trento-pergine-valsugana-italy",
+   "facility": "Fondazione Serena ONLUS-Centro Clinico NEMO Trento",
+   "city": "Pergine Valsugana",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliera-di-perugia-perugia-italy",
+   "facility": "Azienda Ospedaliera di Perugia",
+   "city": "Perugia",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliero-universitaria-pisana-dipartimento-di-medicina-clinica-e-sperimentale-pisa-italy",
+   "facility": "Azienda Ospedaliero Universitaria Pisana, Dipartimento di Medicina Clinica e Sperimentale",
+   "city": "Pisa",
+   "country": "Italy"
+  },
+  {
+   "site_id": "san-camillo-forlanini-hospital-center-for-neuromuscolar-and-neurological-rare-diseases-unit-of-neurology-and-neurophysiopathology-roma-italy",
+   "facility": "San Camillo Forlanini Hospital, Center for Neuromuscolar and Neurological Rare Diseases, Unit of Neurology and Neurophysiopathology",
+   "city": "Roma",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-serena-onlus-centro-clinico-nemo-ancona-torrette-italy",
+   "facility": "Fondazione Serena ONLUS - Centro Clinico NeMO Ancona",
+   "city": "Torrette",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-serena-onlus-centro-clinico-nemo-milan-italy",
+   "facility": "Fondazione Serena ONLUS centro clinico NEMO",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "aou-di-modena-nuovo-ospedale-civile-s-agostino-estense-di-modena-ospedale-di-baggiovara-modena-italy",
+   "facility": "AOU di Modena Nuovo Ospedale Civile S. Agostino Estense di Modena - Ospedale di Baggiovara",
+   "city": "Modena",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-mondino-istituto-neurologico-nazionale-a-carattere-scientifico-irccs-pavia-italy",
+   "facility": "Fondazione Mondino Istituto Neurologico Nazionale a Carattere Scientifico IRCCS",
+   "city": "Pavia",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliero-universitaria-pisana-pisa-italy",
+   "facility": "Azienda Ospedaliero Universitaria Pisana",
+   "city": "Pisa",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliero-universitaria-policlinico-umberto-i-universit-di-roma-la-sapienza-roma-italy",
+   "facility": "Azienda Ospedaliero-Universitaria Policlinico Umberto I - Universit\u00e0 di Roma \"La Sapienza\"",
+   "city": "Roma",
+   "country": "Italy"
+  },
+  {
+   "site_id": "asst-degli-spedali-civili-di-brescia-brescia-italy",
+   "facility": "ASST Degli Spedali Civili di Brescia",
+   "city": "Brescia",
+   "country": "Italy"
+  },
+  {
+   "site_id": "ospedale-policlinico-san-martino-genova-genoa-italy",
+   "facility": "Ospedale Policlinico San Martino, Genova",
+   "city": "Genoa",
+   "country": "Italy"
+  },
+  {
+   "site_id": "don-gnocchi-foundation-rome-italy",
+   "facility": "Don Gnocchi Foundation",
+   "city": "Rome",
+   "country": "Italy"
+  },
+  {
+   "site_id": "research-site-bologna-italy",
+   "facility": "Research Site",
+   "city": "Bologna",
+   "country": "Italy"
+  },
+  {
+   "site_id": "research-site-milan-italy",
+   "facility": "Research Site",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "research-site-naples-italy",
+   "facility": "Research Site",
+   "city": "Naples",
+   "country": "Italy"
+  },
+  {
+   "site_id": "irccs-azienda-ospedaliero-universitaria-di-bologna-bologna-italy",
+   "facility": "IRCCS Azienda Ospedaliero-Universitaria di Bologna",
+   "city": "Bologna",
+   "country": "Italy"
+  },
+  {
+   "site_id": "oculista-ospedale-parma-parma-italy",
+   "facility": "Oculista Ospedale Parma",
+   "city": "Parma",
+   "country": "Italy"
+  },
+  {
+   "site_id": "ospedale-santa-maria-delle-croci-di-ravenna-ravenna-italy",
+   "facility": "Ospedale Santa Maria delle Croci di Ravenna",
+   "city": "Ravenna",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliero-universitaria-careggi-florence-italy",
+   "facility": "Azienda Ospedaliero - Universitaria Careggi",
+   "city": "Florence",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliera-ordine-mauriziano-di-torino-torino-italy",
+   "facility": "Azienda Ospedaliera Ordine Mauriziano di Torino",
+   "city": "Torino",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliero-universitaria-di-bologna-policlinico-sant-orsola-malpighi-bologna-italy",
+   "facility": "Azienda Ospedaliero-Universitaria di Bologna - Policlinico Sant Orsola-Malpighi",
+   "city": "Bologna",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-irccs-ca-granda-ospedale-maggiore-policlinico-milan-italy",
+   "facility": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliero-universitaria-maggiore-della-carit-di-novara-novara-italy",
+   "facility": "Azienda Ospedaliero-Universitaria Maggiore della Carit\u00e0 di Novara",
+   "city": "Novara",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-ptv-policlinico-tor-vergata-roma-italy",
+   "facility": "Fondazione PTV - Policlinico Tor Vergata",
+   "city": "Roma",
+   "country": "Italy"
+  },
+  {
+   "site_id": "umberto-i-policlinico-di-roma-roma-italy",
+   "facility": "Umberto I - Policlinico di Roma",
+   "city": "Roma",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliero-universitaria-citta-della-salute-e-della-scienza-di-torino-torino-italy",
+   "facility": "Azienda Ospedaliero-Universitaria Citta della Salute e della Scienza di Torino",
+   "city": "Torino",
+   "country": "Italy"
+  },
+  {
+   "site_id": "universit-di-bologna-bologna-italy",
+   "facility": "Universit\u00e0 di Bologna",
+   "city": "Bologna",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-policlinico-universitario-a-gemelli-irccs-roma-italy",
+   "facility": "Fondazione Policlinico Universitario A. Gemelli IRCCS",
+   "city": "Roma",
+   "country": "Italy"
+  },
+  {
+   "site_id": "ospedale-riuniti-ancona-ancona-italy",
+   "facility": "Ospedale Riuniti Ancona",
+   "city": "Ancona",
+   "country": "Italy"
+  },
+  {
+   "site_id": "policlinico-s-orsola-malpighi-bologna-italy",
+   "facility": "Policlinico S.Orsola-Malpighi",
+   "city": "Bologna",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-poliambulanza-istituto-ospedaliero-brescia-italy",
+   "facility": "Fondazione Poliambulanza Istituto Ospedaliero",
+   "city": "Brescia",
+   "country": "Italy"
+  },
+  {
+   "site_id": "ospedale-citt-di-lecce-lecce-italy",
+   "facility": "Ospedale Citt\u00e0 di Lecce",
+   "city": "Lecce",
+   "country": "Italy"
+  },
+  {
+   "site_id": "ospedale-del-cuore-g-pasquinucci-massa-italy",
+   "facility": "Ospedale del Cuore \"G. Pasquinucci\"",
+   "city": "Massa",
+   "country": "Italy"
+  },
+  {
+   "site_id": "irccs-policlinico-san-donato-milan-italy",
+   "facility": "IRCCS Policlinico San Donato",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliera-dei-colli-ospedale-monaldi-naples-italy",
+   "facility": "Azienda ospedaliera dei Colli - Ospedale Monaldi",
+   "city": "Naples",
+   "country": "Italy"
+  },
+  {
+   "site_id": "policlinico-paolo-giaccone-palermo-italy",
+   "facility": "Policlinico Paolo Giaccone",
+   "city": "Palermo",
+   "country": "Italy"
+  },
+  {
+   "site_id": "a-o-u-citta-della-salute-e-della-scienza-di-torino-ospedale-molinette-torino-italy",
+   "facility": "A.O.U. Citta della Salute e della Scienza di Torino - Ospedale Molinette",
+   "city": "Torino",
+   "country": "Italy"
+  },
+  {
+   "site_id": "ospedale-c-foncello-di-treviso-treviso-italy",
+   "facility": "Ospedale C\u00e0 Foncello di Treviso",
+   "city": "Treviso",
+   "country": "Italy"
+  },
+  {
+   "site_id": "az-ospedaliero-universitaria-ospedali-riuniti-di-trieste-trieste-italy",
+   "facility": "Az. Ospedaliero-Universitaria \"Ospedali Riuniti\" di Trieste",
+   "city": "Trieste",
+   "country": "Italy"
+  },
+  {
+   "site_id": "ospedale-san-bortolo-vicenza-italy",
+   "facility": "Ospedale San Bortolo",
+   "city": "Vicenza",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-irccs-istituto-neurologico-carlo-besta-milan-italy",
+   "facility": "Fondazione IRCCS Istituto Neurologico Carlo Besta",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "azienda-ospedaliera-universitaria-meyer-irccs-florence-italy",
+   "facility": "Azienda Ospedaliera Universitaria Meyer IRCCS",
+   "city": "Florence",
+   "country": "Italy"
+  },
+  {
+   "site_id": "ospedale-pediatrico-bambino-gesu-rome-italy",
+   "facility": "Ospedale Pediatrico Bambino Gesu",
+   "city": "Rome",
+   "country": "Italy"
+  },
+  {
+   "site_id": "istituto-europeo-di-oncologia-milan-italy",
+   "facility": "Istituto Europeo di Oncologia",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "istituti-clinici-scientifici-maugeri-castel-goffredo-italy",
+   "facility": "Istituti Clinici Scientifici Maugeri",
+   "city": "Castel Goffredo",
+   "country": "Italy"
+  },
+  {
+   "site_id": "istituto-romagnolo-per-lo-studio-dei-tumori-dino-amadori-irst-s-r-l-meldola-italy",
+   "facility": "Istituto Romagnolo per lo Studio dei Tumori \"Dino Amadori\" - IRST S.r.l",
+   "city": "Meldola",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-irccs-istituto-nazionale-dei-tumori-milan-italy",
+   "facility": "Fondazione IRCCS Istituto Nazionale dei tumori",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "instituto-europeo-di-oncologia-milan-italy",
+   "facility": "Instituto Europeo Di Oncologia",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "asst-grande-ospedale-metropolitano-niguarda-milan-italy",
+   "facility": "ASST Grande Ospedale Metropolitano Niguarda",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "site_id": "a-o-u-san-luigi-gonzaga-orbassano-scdu-oncologia-medica-orbassano-italy",
+   "facility": "A.O.U. San Luigi Gonzaga-Orbassano - SCDU Oncologia Medica",
+   "city": "Orbassano",
+   "country": "Italy"
+  },
+  {
+   "site_id": "ospedale-santa-maria-delle-croci-ravenna-italy",
+   "facility": "Ospedale Santa Maria Delle Croci",
+   "city": "Ravenna",
+   "country": "Italy"
+  },
+  {
+   "site_id": "irccs-instituto-nazionale-tumori-ragina-elena-rome-italy",
+   "facility": "IRCCS Instituto Nazionale tumori Ragina Elena",
+   "city": "Rome",
+   "country": "Italy"
+  },
+  {
+   "site_id": "fondazione-policlinico-universitario-a-gemelli-rome-rome-italy",
+   "facility": "Fondazione Policlinico Universitario A Gemelli-Rome",
+   "city": "Rome",
+   "country": "Italy"
+  },
+  {
+   "site_id": "department-of-human-neuroscience-rome-italy",
+   "facility": "Department of Human Neuroscience",
+   "city": "Rome",
+   "country": "Italy"
+  }
+ ]
+}
