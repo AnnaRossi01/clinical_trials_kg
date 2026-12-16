@@ -1,0 +1,13 @@
+PREFIX ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/>
+# Q2: which sites host the most recruiting studies? Sites without a facility name are excluded.
+SELECT ?facility ?city (COUNT(DISTINCT ?study) AS ?n)
+WHERE {
+  ?study ctkg:overall_status ?status ;
+         ctkg:sites ?site .
+  ?site ctkg:facility ?facility ;
+        ctkg:city ?city .
+  FILTER (?status = "RECRUITING" && ?facility != "(not specified)")
+}
+GROUP BY ?site ?facility ?city
+ORDER BY DESC(?n)
+LIMIT 10
