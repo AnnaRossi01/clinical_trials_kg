@@ -1,0 +1,13 @@
+PREFIX ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/>
+
+# Q3: how many studies accept peaple with more than 75 years old? 
+
+SELECT (COUNT(DISTINCT ?study) AS ?n)
+WHERE {
+    ?study ctkg:overall_status ?status .
+    OPTIONAL { ?study ctkg:min_age_years ?min }
+    OPTIONAL { ?study ctkg:max_age_years ?max }
+    FILTER (?status = 'RECRUITING'
+            && (!BOUND(?min) || ?min <= 75)
+            && (!BOUND(?max) || ?max >= 75))
+}

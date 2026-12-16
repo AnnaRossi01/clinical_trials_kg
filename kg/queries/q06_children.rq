@@ -1,0 +1,9 @@
+PREFIX ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/>
+
+# Q6: how many recruiting studies include children?
+SELECT (COUNT(DISTINCT ?study) AS ?n)
+WHERE {
+  ?study ctkg:overall_status ?status ;
+         ctkg:age_groups ?group .
+  FILTER (?status = "RECRUITING" && ?group = "CHILD")
+}
