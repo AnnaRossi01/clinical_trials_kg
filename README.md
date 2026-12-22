@@ -1,1 +1,104 @@
-# clinical_trials_kg
+# Clinical Trials Knowledge Graph
+
+A knowledge graph of recruiting clinical trials with at least one site in Italy, built from [ClinicalTrials.gov](https://clinicaltrials.gov/) and queried with SPARQL. The next step is a natural-language assistant on top of the graph.
+
+**Status: work in progress.** The graph and the first queries work and are checked against the raw data. The assistant is planned, not built yet (see [Roadmap](#roadmap)).
+
+## Why this project
+
+Clinical trial registries are easy to read one study at a time and hard to query across studies. Questions such as "which hospitals run the most recruiting trials?" or "which medical areas have the most studies open to people over 75?" need data about sites, ages, conditions and sponsors to be connected. A graph makes those connections explicit, and SPARQL lets you ask these questions directly.
+
+The goal is a graph that a language model can query reliably, so the questions come first and the data model follows from them.
+
+## Status
+
+| Part | State |
+|------|-------|
+| Download of recruiting studies with a site in Italy (API v2) | Done |
+| Mapping of raw JSON to a LinkML schema | Done |
+| RDF graph (Turtle) built with rdflib | Done |
+| SPARQL queries for the competency questions | In progress |
+| Natural-language assistant (question to SPARQL) | Planned |
+
+## Pipeline
+
+```
+ClinicalTrials.gov API v2
+        |  src/fetch_trials.py
+        v
+data/raw/studies.json
+        |  src/map_studies.py
+        v
+data/processed/studies_mapped.json   (validated against schema/clinical_trials.yaml)
+        |  src/build_graph.py
+        v
+kg/clinical_trials.ttl
+        |  src/run_query.py kg/queries/<query>.rq
+        v
+results
+```
+
+The schema is written in [LinkML](https://linkml.io/) (`schema/clinical_trials.yaml`). Main classes: Study, Sponsor, Condition, MeshTerm, MedicalArea, Intervention, Site. A study is linked to its sponsor, conditions, interventions, sites and medical areas.
+
+## Competency questions and validation
+
+The graph is designed around nine questions (see [`docs/competency_questions.md`](docs/competency_questions.md)). For each query I compute the expected answer with `jq` on the data files, independently of the graph, and check that the SPARQL result matches. The expected values are in [`docs/baseline_answers.md`](docs/baseline_answers.md).
+
+| Question | Expected (jq) | Graph |
+|----------|---------------|-------|
+| Q1. Recruiting studies with at least one site in Italy | 4035 | 4035 |
+| Q2. Sites with the most recruiting studies | top site: 147 studies | matches |
+| Q3. Recruiting studies open to participants aged 75 or older | 3236 | TODO |
+| Q5. Studies with a phase 3 arm | 670 | 670 |
+| Q6. Recruiting studies that include children | 886 | TODO |
+
+Q4 and Q7 to Q9 are still to do.
+
+## How to run
+
+Tested on Linux Mint with Python 3.
+
+```bash
+git clone https://github.com/AnnaRossi01/clinical_trials_kg.git
+cd clinical_trials_kg
+python3 -m venv .venv
+source .venv/bin/activate
+pip install linkml rdflib requests
+
+python src/fetch_trials.py      # downloads data/raw/studies.json
+python src/map_studies.py       # writes data/processed/studies_mapped.json
+python src/build_graph.py       # writes kg/clinical_trials.ttl
+python src/run_query.py kg/queries/q01_recruiting_in_italy.rq
+```
+
+Raw and processed data and the full graph are not committed. A small sample is in `data/sample/` and `kg/sample.ttl`.
+
+## Design decisions
+
+The full list is in [`docs/design_decisions.md`](docs/design_decisions.md). The main ones:
+
+- **Medical areas** are the top-level MeSH disease categories. A study can belong to more than one area, so counts per area add up to more than the number of studies.
+- **Ages** are converted to years. A missing maximum age means no upper limit, and a missing minimum age means no lower limit.
+- **Sites** without a facility name are kept as "(not specified)" and left out of site rankings.
+- **Conditions and interventions** are merged by a lowercase slug of the name, so spelling variants of the same name become one node. Real synonyms are not merged.
+
+Known limitation: the same hospital registered under different names (for example two spellings of San Raffaele) becomes two Site nodes, so site rankings can underestimate it.
+
+## Roadmap
+
+- Finish the remaining competency questions (Q4, Q7, Q8, Q9) with checked answers.
+- Normalise interventions using the MeSH terms in `interventionBrowseModule`.
+- Add tests for the mapping and the graph.
+- Build an assistant that translates a question into SPARQL, runs it on the graph and answers from the result. It will be evaluated on questions with known answers, such as the ones above.
+
+## Related work
+
+Chen et al., "CTKG: a knowledge graph of clinical trials", *Scientific Reports* 12, 2022 ([link](https://www.nature.com/articles/s41598-022-08454-z)), builds a much larger graph from the whole registry. This project is smaller and has a narrower scope (recruiting studies in Italy), and it is built around verified answers to concrete questions and a future question-answering assistant.
+
+## Use of AI tools
+
+I used an AI assistant (Claude) to learn the tools, review my code and debug errors. Every result is checked against the raw data. A log of how AI was used is in [`docs/ai_log.md`](docs/ai_log.md).
+
+## Data source
+
+Data come from the public ClinicalTrials.gov API v2. Please check the [terms and conditions](https://clinicaltrials.gov/about-site/terms-conditions) before reusing them.
