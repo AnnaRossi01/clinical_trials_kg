@@ -84,13 +84,6 @@ The full list is in [`docs/design_decisions.md`](docs/design_decisions.md). The 
 
 Known limitation: the same hospital registered under different names (for example two spellings of San Raffaele) becomes two Site nodes, so site rankings can underestimate it.
 
-## Roadmap
-
-- Finish the remaining competency questions (Q4, Q7, Q8, Q9) with checked answers.
-- Normalise interventions using the MeSH terms in `interventionBrowseModule`.
-- Add tests for the mapping and the graph.
-- Build an assistant that translates a question into SPARQL, runs it on the graph and answers from the result. It will be evaluated on questions with known answers, such as the ones above.
-
 ## Related work
 
 Chen et al., "CTKG: a knowledge graph of clinical trials", *Scientific Reports* 12, 2022 ([link](https://www.nature.com/articles/s41598-022-08454-z)), builds a much larger graph from the whole registry. This project is smaller and has a narrower scope (recruiting studies in Italy), and it is built around verified answers to concrete questions and a future question-answering assistant.
