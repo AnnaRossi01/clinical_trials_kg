@@ -1,0 +1,13 @@
+PREFIX ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/>
+# Q9: in which medical areas does a given site have recruiting studies?
+# The site is fixed here to Sant'Orsola (Bologna); the counts are studies per area.
+SELECT ?area (COUNT(DISTINCT ?study) AS ?n)
+WHERE {
+  ?study ctkg:overall_status ?status ;
+         ctkg:sites <https://w3id.org/annarossi01/clinical-trials-kg/site/irccs-azienda-ospedaliero-universitaria-di-bologna-bologna-italy> ;
+         ctkg:medical_areas ?medical_area .
+  ?medical_area ctkg:area_name ?area .
+  FILTER (?status = "RECRUITING")
+}
+GROUP BY ?area
+ORDER BY DESC(?n) ?area

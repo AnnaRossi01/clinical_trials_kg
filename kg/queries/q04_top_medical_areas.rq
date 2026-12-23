@@ -1,0 +1,12 @@
+PREFIX ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/>
+# Q4: which medical areas have the most recruiting studies? A study can count in more than one area.
+SELECT ?area (COUNT(DISTINCT ?study) AS ?n)
+WHERE {
+  ?study ctkg:overall_status ?status ;
+         ctkg:medical_areas ?medical_area .
+  ?medical_area ctkg:area_name ?area .
+  FILTER (?status = "RECRUITING")
+}
+GROUP BY ?area
+ORDER BY DESC(?n)
+

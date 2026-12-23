@@ -1,0 +1,14 @@
+PREFIX ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/>
+# Q7: which sponsors run recruiting studies in the most medical areas?
+SELECT ?sponsor (COUNT(DISTINCT ?area) AS ?n_areas)
+WHERE {
+  ?study ctkg:overall_status ?status ;
+         ctkg:lead_sponsor ?sp ;
+         ctkg:medical_areas ?medical_area .
+  ?sp ctkg:sponsor_name ?sponsor .
+  ?medical_area ctkg:area_name ?area .
+  FILTER (?status = "RECRUITING")
+}
+GROUP BY ?sponsor
+ORDER BY DESC(?n_areas) ?sponsor
+LIMIT 10
