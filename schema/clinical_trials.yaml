@@ -53,6 +53,10 @@ classes:
         range: MeshTerm
         multivalued: true
         description: Broader MeSH terms above the condition terms.
+      intervention_mesh_terms:
+        range: MeshTerm
+        multivalued: true
+        description: MeSH terms assigned to the study interventions. Present for about 38% of studies.
       medical_areas:
         range: MedicalArea
         multivalued: true

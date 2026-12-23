@@ -99,6 +99,7 @@ def build(data):
             "conditions": condition_uri,
             "condition_mesh_terms": lambda x: MESH[x],
             "condition_ancestors": lambda x: MESH[x],
+            "intervention_mesh_terms": lambda x: MESH[x],
             "medical_areas": area_uri,
             "interventions": intervention_uri,
             "sites": site_uri,

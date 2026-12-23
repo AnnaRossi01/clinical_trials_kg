@@ -45,6 +45,7 @@ def map_study(raw, areas, entities, stats):
     """Convert one raw study into a Study record and register the entities it points to."""
     p = raw.get("protocolSection", {})
     cb = raw.get("derivedSection", {}).get("conditionBrowseModule", {})
+    ib = raw.get("derivedSection", {}).get("interventionBrowseModule", {})
     sponsor = p.get("sponsorCollaboratorsModule", {}).get("leadSponsor", {})
     elig = p.get("eligibilityModule", {})
     arms = p.get("armsInterventionsModule", {})
@@ -74,6 +75,10 @@ def map_study(raw, areas, entities, stats):
         entities["mesh_terms"][term["id"]] = {"mesh_id": term["id"], "term": term["term"]}
     study_areas = sorted({t["term"] for t in mesh} & areas)
 
+    # MeSH terms of the interventions (kept apart from `mesh`, which is used for the areas)
+    for term in ib.get("meshes", []):
+        entities["mesh_terms"][term["id"]] = {"mesh_id": term["id"], "term": term["term"]}
+
     if sponsor.get("name"):
         entities["sponsors"][sponsor["name"]] = {
             "sponsor_name": sponsor["name"], "sponsor_class": sponsor.get("class"),
@@ -99,6 +104,7 @@ def map_study(raw, areas, entities, stats):
         "conditions": conditions,
         "condition_mesh_terms": unique(t["id"] for t in cb.get("meshes", [])),
         "condition_ancestors": unique(t["id"] for t in cb.get("ancestors", [])),
+        "intervention_mesh_terms": unique(t["id"] for t in ib.get("meshes", [])),
         "medical_areas": study_areas,
         "interventions": interventions,
         "sites": unique(site_ids),
