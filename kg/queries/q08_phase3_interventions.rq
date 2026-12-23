@@ -1,0 +1,16 @@
+PREFIX ctkg: <https://w3id.org/annarossi01/clinical-trials-kg/>
+PREFIX mesh: <http://id.nlm.nih.gov/mesh/>
+# Q8: which interventions appear most often in phase 3 studies for a given condition,
+# including its subcategories? The condition is fixed here to Cardiovascular Diseases (D002318).
+# Only studies with MeSH terms on interventions are counted (1544 of 4035).
+SELECT ?name (COUNT(DISTINCT ?study) AS ?n)
+WHERE {
+  ?study ctkg:phases ?phase ;
+         (ctkg:condition_mesh_terms|ctkg:condition_ancestors) mesh:D002318 ;
+         ctkg:intervention_mesh_terms ?intervention .
+  ?intervention ctkg:term ?name .
+  FILTER (?phase = "PHASE3")
+}
+GROUP BY ?name
+ORDER BY DESC(?n) ?name
+LIMIT 10
